@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Default / English (en + x-default) -->
+  <url>
+    <loc>https://phyoedhana.me/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="my" href="https://phyoedhana.me/?lang=my"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://phyoedhana.me/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://phyoedhana.me/?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://phyoedhana.me/?lang=ko"/>
+    <image:image>
+      <image:loc>https://phyoedhana.me/images/og-cover.jpg</image:loc>
+      <image:title>Phyoe Dhana — Documentary Filmmaker &amp; Music Video Director</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://phyoedhana.me/images/profile-portrait.jpg</image:loc>
+      <image:title>Phyoe Dhana — Documentary Filmmaker in Exile</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://phyoedhana.me/images/shattered-dreams-poster.jpg</image:loc>
+      <image:title>Behind the Civil War — Feature Documentary by Phyoe Dhana</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://phyoedhana.me/images/with-children.jpg</image:loc>
+      <image:title>The Shattered Dream (2023) — Documentary by Phyoe Dhana</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://phyoedhana.me/images/spring-hope-thumbnail.jpg</image:loc>
+      <image:title>Spring Hope (2024) — Documentary by Phyoe Dhana</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://phyoedhana.me/images/covid19-working-class-thumbnail.jpg</image:loc>
+      <image:title>COVID-19 and the Working Class: Post-Nargis Yangon (2020) — Documentary Series by Phyoe Dhana</image:title>
+    </image:image>
+  </url>
+
+  <!-- Burmese / Myanmar (my) -->
+  <url>
+    <loc>https://phyoedhana.me/?lang=my</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="my" href="https://phyoedhana.me/?lang=my"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://phyoedhana.me/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://phyoedhana.me/?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://phyoedhana.me/?lang=ko"/>
+  </url>
+
+  <!-- Japanese (ja) -->
+  <url>
+    <loc>https://phyoedhana.me/?lang=ja</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="my" href="https://phyoedhana.me/?lang=my"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://phyoedhana.me/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://phyoedhana.me/?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://phyoedhana.me/?lang=ko"/>
+  </url>
+
+  <!-- Thai (th) -->
+  <url>
+    <loc>https://phyoedhana.me/?lang=th</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="my" href="https://phyoedhana.me/?lang=my"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://phyoedhana.me/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://phyoedhana.me/?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://phyoedhana.me/?lang=ko"/>
+  </url>
+
+  <!-- Korean (ko) -->
+  <url>
+    <loc>https://phyoedhana.me/?lang=ko</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://phyoedhana.me/"/>
+    <xhtml:link rel="alternate" hreflang="my" href="https://phyoedhana.me/?lang=my"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://phyoedhana.me/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://phyoedhana.me/?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://phyoedhana.me/?lang=ko"/>
+  </url>
+
+</urlset>

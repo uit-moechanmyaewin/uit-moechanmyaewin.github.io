@@ -10,31 +10,96 @@ document.addEventListener('DOMContentLoaded', () => {
     // ============================================
     const preloader = document.querySelector('.preloader');
     const countdownNum = document.getElementById('countdownNum');
+    const preloaderSkip = document.getElementById('preloaderSkip') || document.querySelector('.preloader-skip');
+    const cameraFlash = document.querySelector('.camera-flash');
     let count = 5;
+    let countdownTimer = null;
+    let postLoadInitialized = false;
 
-    function updateCountdown() {
-        if (countdownNum) countdownNum.textContent = count;
-        if (count > 1) {
-            count--;
-            setTimeout(updateCountdown, 900);
-        } else {
-            setTimeout(() => {
-                if (preloader) {
-                    preloader.classList.add('hidden');
-                    document.body.style.overflow = '';
-                    initPostLoad();
-                }
-            }, 500);
+    function triggerCameraFlash() {
+        if (!cameraFlash) return;
+        cameraFlash.classList.add('active');
+        setTimeout(() => cameraFlash.classList.remove('active'), 500);
+    }
+
+    function initPostLoad(options = {}) {
+        if (postLoadInitialized) return;
+        postLoadInitialized = true;
+        if (options.flash !== false) {
+            triggerCameraFlash();
+        }
+        initScrollReveal();
+        initSectionVisibility();
+    }
+
+    function markIntroSeen() {
+        try {
+            sessionStorage.setItem('pd_intro_seen', '1');
+        } catch (e) {
+            // Ignore storage restriction errors
         }
     }
 
-    document.body.style.overflow = 'hidden';
-    setTimeout(updateCountdown, 300);
+    function hasSeenIntro() {
+        try {
+            return sessionStorage.getItem('pd_intro_seen') === '1';
+        } catch (e) {
+            return false;
+        }
+    }
 
-    function initPostLoad() {
-        triggerCameraFlash();
-        initScrollReveal();
-        initSectionVisibility();
+    function dismissPreloader(options = {}) {
+        if (countdownTimer) {
+            clearTimeout(countdownTimer);
+            countdownTimer = null;
+        }
+        markIntroSeen();
+        if (preloader) {
+            if (options.instant) {
+                preloader.style.transition = 'none';
+            }
+            preloader.classList.add('hidden');
+        }
+        document.body.style.overflow = '';
+        initPostLoad({ flash: options.flash !== false });
+    }
+
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!preloader || prefersReducedMotion || hasSeenIntro()) {
+        dismissPreloader({ instant: true, flash: false });
+    } else {
+        document.body.style.overflow = 'hidden';
+
+        function updateCountdown() {
+            if (!preloader || preloader.classList.contains('hidden')) return;
+            if (countdownNum) countdownNum.textContent = count;
+            if (count > 1) {
+                count--;
+                countdownTimer = setTimeout(updateCountdown, 450);
+            } else {
+                countdownTimer = setTimeout(() => {
+                    dismissPreloader({ instant: false, flash: true });
+                }, 250);
+            }
+        }
+
+        countdownTimer = setTimeout(updateCountdown, 180);
+    }
+
+    // Bind Skip Intro button (direct + delegated fallback if injected dynamically)
+    if (preloaderSkip) {
+        preloaderSkip.addEventListener('click', (e) => {
+            e.preventDefault();
+            dismissPreloader({ instant: false, flash: false });
+        });
+    } else if (preloader) {
+        preloader.addEventListener('click', (e) => {
+            if (e.target.closest('#preloaderSkip, .preloader-skip')) {
+                e.preventDefault();
+                dismissPreloader({ instant: false, flash: false });
+            }
+        });
     }
 
     // ============================================
@@ -43,7 +108,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const navbar = document.querySelector('.navbar');
     const navToggle = document.querySelector('.nav-toggle');
     const navMenu = document.querySelector('.nav-menu');
-    const navLinks = document.querySelectorAll('.nav-link:not(.support-link)');
+    const spyNavLinks = document.querySelectorAll('.nav-link:not(.support-link)');
+    const allNavLinks = document.querySelectorAll('.nav-link');
+
+    function closeMobileDrawer() {
+        if (navMenu) navMenu.classList.remove('active');
+        if (navToggle) navToggle.classList.remove('active');
+    }
 
     // Single unified scroll handler (perf: only one listener)
     let scrollTicking = false;
@@ -72,10 +143,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 const sectionTop = section.offsetTop;
                 const sectionHeight = section.offsetHeight;
                 const sectionId = section.getAttribute('id');
-                const navLink = document.querySelector(`.nav-link[href="#${sectionId}"]`);
+                const navLink = document.querySelector(`.nav-link:not(.support-link)[href="#${sectionId}"]`);
                 if (navLink) {
                     if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
-                        navLinks.forEach(l => l.classList.remove('active'));
+                        spyNavLinks.forEach(l => l.classList.remove('active'));
                         navLink.classList.add('active');
                     }
                 }
@@ -91,22 +162,23 @@ document.addEventListener('DOMContentLoaded', () => {
     if (navToggle) {
         navToggle.addEventListener('click', () => {
             navToggle.classList.toggle('active');
-            navMenu.classList.toggle('active');
+            if (navMenu) navMenu.classList.toggle('active');
         });
     }
 
-    // Smooth scroll for nav links
-    navLinks.forEach(link => {
+    // Close drawer and smooth-scroll for ALL nav links (including .support-link)
+    allNavLinks.forEach(link => {
         link.addEventListener('click', (e) => {
-            e.preventDefault();
+            closeMobileDrawer();
             const targetId = link.getAttribute('href');
-            const target = document.querySelector(targetId);
-            if (target) {
-                if (navMenu) navMenu.classList.remove('active');
-                if (navToggle) navToggle.classList.remove('active');
-                const offset = 80;
-                const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
-                window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+            if (targetId && targetId.startsWith('#') && targetId.length > 1) {
+                const target = document.querySelector(targetId);
+                if (target) {
+                    e.preventDefault();
+                    const offset = 80;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                }
             }
         });
     });
@@ -217,6 +289,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
+            if (preloader && !preloader.classList.contains('hidden')) {
+                e.preventDefault();
+                dismissPreloader({ instant: false, flash: false });
+                return;
+            }
+            if (navMenu && navMenu.classList.contains('active')) {
+                closeMobileDrawer();
+            }
             closeLightbox();
             return;
         }
@@ -254,16 +334,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setInterval(updateFrameCounter, 200);
     }
 
-    // ============================================
-    // CAMERA FLASH
-    // ============================================
-    const cameraFlash = document.querySelector('.camera-flash');
-
-    function triggerCameraFlash() {
-        if (!cameraFlash) return;
-        cameraFlash.classList.add('active');
-        setTimeout(() => cameraFlash.classList.remove('active'), 500);
-    }
+    // Camera flash initialized at top with preloader lifecycle
 
     // ============================================
     // SECTION VISIBILITY (for animations)
@@ -380,9 +451,14 @@ document.addEventListener('DOMContentLoaded', () => {
     function animateCounters() {
         const counters = document.querySelectorAll('.stat-number');
         counters.forEach(counter => {
-            const target = parseInt(counter.textContent);
+            const rawTarget = counter.dataset.target;
+            const target = rawTarget !== undefined
+                ? parseInt(rawTarget, 10)
+                : parseInt(counter.textContent, 10);
             if (isNaN(target)) return;
-            const suffix = counter.textContent.replace(/[0-9]/g, '');
+            const suffix = counter.dataset.suffix !== undefined
+                ? counter.dataset.suffix
+                : (counter.textContent.trim().replace(/^[0-9\u1040-\u1049]+/, '') || '+');
             let current = 0;
             const increment = target / 60;
             const timer = setInterval(() => {
@@ -508,7 +584,8 @@ document.addEventListener('DOMContentLoaded', () => {
             
             vlbStage.appendChild(video);
             
-            vlbTitle.textContent = dataset.title;
+            const localizedTitle = card.querySelector('.work-title, .mv-title')?.textContent?.trim();
+            vlbTitle.textContent = localizedTitle || dataset.title || '';
             vlbYtLink.href = dataset.youtube;
             vlbCounter.textContent = `${idx + 1} / ${mvCards.length}`;
             vlbCounter.hidden = mvCards.length <= 1;

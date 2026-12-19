@@ -31,17 +31,26 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         animateFollower();
 
-        // Hover effect on interactive elements
-        const hoverTargets = document.querySelectorAll('a, button, .gallery-item, .work-card, .nav-link, .social-link, .btn, .stat-item, .donation-amounts span');
-        hoverTargets.forEach(target => {
-            target.addEventListener('mouseenter', () => {
+        // Hover effect on interactive elements (delegated so static & dynamic switcher controls always respond)
+        const hoverSelector = 'a, button, .gallery-item, .work-card, .mv-embed-card, .nav-link, .social-link, .btn, .stat-item, .donation-amounts span, .pd-theme-btn, .pd-lang-trigger, .pd-lang-item, .pd-flag-dock-btn, .pd-mobile-theme-btn, .preloader-skip, .work-thumbnail-link';
+
+        document.addEventListener('mouseover', (e) => {
+            if (e.target && typeof e.target.closest === 'function' && e.target.closest(hoverSelector)) {
                 follower.classList.add('hovering');
                 cursor.style.transform = 'scale(0.5)';
-            });
-            target.addEventListener('mouseleave', () => {
+            }
+        });
+
+        document.addEventListener('mouseout', (e) => {
+            if (!e.target || typeof e.target.closest !== 'function') return;
+            const fromTarget = e.target.closest(hoverSelector);
+            const toTarget = (e.relatedTarget && typeof e.relatedTarget.closest === 'function')
+                ? e.relatedTarget.closest(hoverSelector)
+                : null;
+            if (fromTarget && !toTarget) {
                 follower.classList.remove('hovering');
                 cursor.style.transform = 'scale(1)';
-            });
+            }
         });
     }
 

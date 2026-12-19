@@ -171,7 +171,7 @@
 
 .hover-lift:hover {
     transform: translateY(-8px);
-    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+    box-shadow: var(--shadow-elevated);
 }
 
 .hover-glow {
@@ -179,7 +179,7 @@
 }
 
 .hover-glow:hover {
-    box-shadow: 0 0 30px var(--color-accent-glow), 0 0 60px rgba(201, 162, 39, 0.1);
+    box-shadow: 0 0 30px var(--color-accent-glow), 0 0 60px rgba(var(--accent-rgb), 0.12);
 }
 
 .hover-border-glow {
@@ -213,16 +213,24 @@
 /* ============================================
    TYPEWRITER EFFECT
    ============================================ */
-.typewriter {
+.typewriter,
+.hero-tagline.typewriter {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
     overflow: hidden;
     white-space: nowrap;
     border-right: 2px solid var(--color-accent);
-    animation: typewriting 3.5s steps(40) forwards, blinkCaret 0.75s step-end infinite;
+    animation:
+        fadeIn 0.2s ease 0.6s both,
+        typewriting 3.2s steps(44, end) 0.6s both,
+        blinkCaret 0.75s step-end infinite;
 }
 
 @keyframes typewriting {
-    from { width: 0; }
-    to { width: 100%; }
+    from { max-width: 0; }
+    to { max-width: 100%; }
 }
 
 @keyframes blinkCaret {
@@ -230,14 +238,39 @@
     50% { border-color: var(--color-accent); }
 }
 
+/* Disable nowrap/clipping typewriter on non-English scripts & mobile viewports */
+html:not(:lang(en)) .typewriter,
+html:not(:lang(en)) .hero-tagline.typewriter {
+    width: auto;
+    max-width: 42ch;
+    overflow: visible;
+    white-space: normal;
+    border-right: none;
+    line-height: 1.75;
+    animation: fadeIn 1.2s ease 0.6s forwards;
+}
+
+@media (max-width: 768px) {
+    .typewriter,
+    .hero-tagline.typewriter {
+        width: auto;
+        max-width: 38ch;
+        overflow: visible;
+        white-space: normal;
+        border-right: none;
+        line-height: 1.7;
+        animation: fadeIn 1.2s ease 0.6s forwards;
+    }
+}
+
 /* ============================================
    LOADING SKELETON
    ============================================ */
 .skeleton {
     background: linear-gradient(90deg,
-        rgba(255,255,255,0.02) 25%,
-        rgba(255,255,255,0.05) 50%,
-        rgba(255,255,255,0.02) 75%);
+        rgba(var(--fg-rgb), 0.02) 25%,
+        rgba(var(--fg-rgb), 0.06) 50%,
+        rgba(var(--fg-rgb), 0.02) 75%);
     background-size: 200% 100%;
     animation: skeletonShimmer 1.5s ease infinite;
 }
@@ -371,7 +404,7 @@
 }
 
 .vf-dot.red { background: var(--color-red); }
-.vf-dot.green { background: #27c96e; }
+.vf-dot.green { background: var(--color-success); }
 
 .vf-label { color: var(--color-text-muted); }
 .vf-value { color: var(--color-text-primary); }
@@ -509,7 +542,7 @@
 .work-card {
     opacity: 0;
     transform: translateY(40px);
-    transition: opacity 0.8s ease, transform 0.8s ease, box-shadow 0.6s ease;
+    transition: opacity 0.8s ease, transform 0.8s ease, box-shadow 0.6s ease, background-color 0.38s ease, border-color 0.32s ease;
 }
 
 .work-card.active { opacity: 1; transform: translateY(0); }
@@ -531,7 +564,7 @@
 .mv-embed-card {
     opacity: 0;
     transform: translateY(30px);
-    transition: opacity 0.7s ease, transform 0.7s ease, box-shadow 0.5s ease;
+    transition: opacity 0.7s ease, transform 0.7s ease, box-shadow 0.5s ease, background-color 0.38s ease, border-color 0.32s ease;
 }
 
 .mv-embed-card.active { opacity: 1; transform: translateY(0); }
@@ -623,7 +656,7 @@
     top: 50%; left: 50%;
     transform: translate(-50%, -50%);
     width: 120px; height: 120px;
-    border: 2px solid rgba(201, 162, 39, 0.3);
+    border: 2px solid rgba(var(--accent-rgb), 0.3);
     border-radius: var(--radius-full);
     opacity: 0;
     animation: focusRingPulse 4s ease-in-out infinite;

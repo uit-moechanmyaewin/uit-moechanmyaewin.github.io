@@ -1,0 +1,5 @@
+# Phyoe Dhana — Documentary Filmmaker Portfolio (https://phyoedhana.me)
+User-agent: *
+Allow: /
+
+Sitemap: https://phyoedhana.me/sitemap.xml

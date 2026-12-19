@@ -125,6 +125,25 @@
         // --- Layout: match photo plane to the on-screen .about-image rect ---
         var pw = 1, ph = 1, ox = 0, oy = 0, starR = 30;
 
+        // Emulate CSS `object-fit: cover; object-position: center top` on the Three.js texture
+        // so square (1:1) portraits mapped onto the 4:5 plane never horizontally squish.
+        function applyTextureCover(tex) {
+            if (!tex || !tex.image || !pw || !ph) return;
+            var iw = tex.image.naturalWidth || tex.image.videoWidth || tex.image.width || 0;
+            var ih = tex.image.naturalHeight || tex.image.videoHeight || tex.image.height || 0;
+            var imgAspect = (iw > 0 && ih > 0) ? (iw / ih) : 1;
+            var planeAspect = pw / ph;
+            if (planeAspect < imgAspect) {
+                var rx = planeAspect / imgAspect;
+                tex.repeat.set(rx, 1);
+                tex.offset.set((1 - rx) * 0.5, 0);
+            } else {
+                var ry = imgAspect / planeAspect;
+                tex.repeat.set(1, ry);
+                tex.offset.set(0, 1 - ry); // anchor top like CSS object-position: center top
+            }
+        }
+
         function layout() {
             var cRect = canvas.getBoundingClientRect();
             var iRect = aboutImage.getBoundingClientRect();
@@ -136,13 +155,14 @@
             camera.position.z = (ch / 2) / Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
             camera.updateProjectionMatrix();
 
-            pw = iRect.width;
-            ph = iRect.height;
+            pw = Math.max(1, iRect.width);
+            ph = Math.max(1, iRect.height);
             ox = (iRect.left + iRect.width / 2) - (cRect.left + cRect.width / 2);
             oy = (iRect.top + iRect.height / 2) - (cRect.top + cRect.height / 2);
 
             photoPlane.scale.set(pw, ph, 1);
             photoPlane.position.set(ox, -oy, 0);
+            applyTextureCover(photoMat.map);
 
             plate.scale.set(pw + 16, ph + 16, 12);
             plate.position.set(ox, -oy, -8);

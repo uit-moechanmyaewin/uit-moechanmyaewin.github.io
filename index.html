@@ -1,46 +1,591 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="noir">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Phyoe Dhana | Documentary Filmmaker & Music Video Director</title>
-    <meta name="description" content="Phyoe Dhana - Myanmar Documentary Filmmaker in Exile. Former student activist, founder of Premium Records. Capturing truth, resistance, and resilience through the lens.">
-    <meta name="keywords" content="Phyoe Dhana, Documentary, Filmmaker, Myanmar, Burma, Exile, Human Rights, Documentary Film, Music Video, Premium Records, Spring Revolution">
-    
+    <title>Phyoe Dhana | Documentary Filmmaker &amp; Music Video Director</title>
+    <meta name="description" content="Phyoe Dhana (ဖြိုးဓန / ピョーダナー) — Myanmar documentary filmmaker and music video director in exile. Former student activist, founder of Premium Records, directing Behind the Civil War and human rights documentaries.">
+    <meta name="keywords" content="Phyoe Dhana, Documentary, Filmmaker, Myanmar, Burma, Exile, Human Rights, Documentary Film, Music Video, Premium Records, Spring Revolution, Behind the Civil War, Docu Athan">
+    <meta name="author" content="Phyoe Dhana">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#050507">
+    <meta name="color-scheme" content="dark light">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- Canonical & Multilingual Hreflang Cluster (en, my, ja, th, ko + x-default) -->
+    <link rel="canonical" href="https://phyoedhana.me/" id="seo-canonical">
+    <link rel="alternate" hreflang="x-default" href="https://phyoedhana.me/">
+    <link rel="alternate" hreflang="en" href="https://phyoedhana.me/">
+    <link rel="alternate" hreflang="my" href="https://phyoedhana.me/?lang=my">
+    <link rel="alternate" hreflang="ja" href="https://phyoedhana.me/?lang=ja">
+    <link rel="alternate" hreflang="th" href="https://phyoedhana.me/?lang=th">
+    <link rel="alternate" hreflang="ko" href="https://phyoedhana.me/?lang=ko">
+
     <!-- Open Graph -->
-    <meta property="og:title" content="Phyoe Dhana | Documentary Filmmaker & Music Video Director">
-    <meta property="og:description" content="Myanmar Documentary Filmmaker in Exile - Capturing truth, resistance, and resilience through the lens. Founder of Premium Records.">
-    <meta property="og:image" content="https://phyoedhana.me/images/profile-portrait.jpg">
+    <meta property="og:type" content="profile">
+    <meta property="profile:first_name" content="Phyoe">
+    <meta property="profile:last_name" content="Dhana">
+    <meta property="profile:username" content="phyoedhana">
+    <meta property="og:site_name" content="Phyoe Dhana — Documentary Filmmaker">
+    <meta property="og:url" content="https://phyoedhana.me/" id="seo-og-url">
+    <meta property="og:title" content="Phyoe Dhana | Documentary Filmmaker &amp; Music Video Director" id="seo-og-title">
+    <meta property="og:description" content="Myanmar Documentary Filmmaker in Exile — Capturing truth, civilian resilience, and resistance through the lens. Founder of Premium Records." id="seo-og-desc">
+    <meta property="og:image" content="https://phyoedhana.me/images/og-cover.jpg">
+    <meta property="og:image:secure_url" content="https://phyoedhana.me/images/og-cover.jpg">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Phyoe Dhana - Documentary Filmmaker">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://phyoedhana.me">
-    <meta property="og:site_name" content="Phyoe Dhana Portfolio">
-    <meta property="og:locale" content="en_US">
-    
-    <!-- Twitter Card -->
+    <meta property="og:image:alt" content="Phyoe Dhana — Myanmar Documentary Filmmaker &amp; Music Video Director">
+    <!-- Secondary 1:1 Portrait Asset -->
+    <meta property="og:image" content="https://phyoedhana.me/images/profile-portrait.jpg">
+    <meta property="og:image:secure_url" content="https://phyoedhana.me/images/profile-portrait.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1440">
+    <meta property="og:image:height" content="1440">
+    <meta property="og:image:alt" content="Portrait of Phyoe Dhana, Myanmar documentary filmmaker in exile">
+    <meta property="og:locale" content="en_US" id="seo-og-locale">
+    <meta property="og:locale:alternate" content="my_MM">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="th_TH">
+    <meta property="og:locale:alternate" content="ko_KR">
+
+    <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Phyoe Dhana | Documentary Filmmaker">
-    <meta name="twitter:description" content="Myanmar Documentary Filmmaker in Exile - Founder of Premium Records">
-    <meta name="twitter:image" content="https://phyoedhana.me/images/profile-portrait.jpg">
-    
-    <!-- Telegram specific -->
-    <meta name="telegram:channel" content="@phyoedhana">
-    <link rel="image_src" href="https://phyoedhana.me/images/profile-portrait.jpg">
-    
-    <!-- Fonts -->
+    <meta name="twitter:title" content="Phyoe Dhana | Documentary Filmmaker &amp; Music Video Director" id="seo-tw-title">
+    <meta name="twitter:description" content="Myanmar Documentary Filmmaker in Exile — Directing Behind the Civil War &amp; founder of Premium Records." id="seo-tw-desc">
+    <meta name="twitter:image" content="https://phyoedhana.me/images/og-cover.jpg">
+    <meta name="twitter:image:alt" content="Phyoe Dhana — Myanmar Documentary Filmmaker &amp; Music Video Director">
+
+    <!-- Legacy Image Discovery -->
+    <link rel="image_src" href="https://phyoedhana.me/images/og-cover.jpg">
+
+    <!-- Flash-Free Early Language & Theme Initialization (runs before first paint) -->
+    <script>
+    (function () {
+        var L = { en: 1, my: 1, ja: 1, th: 1, ko: 1 };
+        var T = { noir: 1, archival: 1, midnight: 1 };
+        var d = document.documentElement;
+        var p, ql, qt, sl, st;
+        try { p = new URLSearchParams(window.location.search); } catch (e) {}
+        ql = p && p.get('lang');
+        qt = p && p.get('theme');
+        try {
+            sl = localStorage.getItem('pd_lang');
+            st = localStorage.getItem('pd_theme');
+        } catch (e) {}
+        var lang = (ql && L[ql]) ? ql : ((sl && L[sl]) ? sl : 'en');
+        var theme = (qt && T[qt]) ? qt : ((st && T[st]) ? st : 'noir');
+        d.lang = lang;
+        d.dataset.theme = theme;
+        try {
+            if (ql && L[ql]) localStorage.setItem('pd_lang', lang);
+            if (qt && T[qt]) localStorage.setItem('pd_theme', theme);
+        } catch (e) {}
+    })();
+    </script>
+
+    <!-- Icons & Multi-Script Fonts (Latin + Myanmar + Japanese + Thai + Korean) -->
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;600&family=Noto+Serif+KR:wght@400;600&family=Noto+Serif+Myanmar:wght@400;600&family=Noto+Serif+Thai:wght@400;600&family=Padauk:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Schema.org Rich JSON-LD (@graph) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://phyoedhana.me/#website",
+          "url": "https://phyoedhana.me/",
+          "name": "Phyoe Dhana — Documentary Filmmaker Portfolio",
+          "alternateName": [
+            "ဖြိုးဓန — မှတ်တမ်းရုပ်ရှင်ဒါရိုက်တာ",
+            "ピョーダナー — ドキュメンタリー映像作家ポートフォリオ"
+          ],
+          "description": "Official documentary filmography and visual production portfolio of Myanmar filmmaker in exile Phyoe Dhana.",
+          "inLanguage": ["en", "my", "ja", "th", "ko"],
+          "publisher": {
+            "@id": "https://phyoedhana.me/#person"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://phyoedhana.me/#profilepage",
+          "url": "https://phyoedhana.me/",
+          "name": "Phyoe Dhana | Documentary Filmmaker & Music Video Director",
+          "isPartOf": {
+            "@id": "https://phyoedhana.me/#website"
+          },
+          "mainEntity": {
+            "@id": "https://phyoedhana.me/#person"
+          },
+          "about": {
+            "@id": "https://phyoedhana.me/#person"
+          },
+          "dateCreated": "2024-02-18T00:00:00+07:00",
+          "dateModified": "2026-12-19T00:00:00+07:00",
+          "inLanguage": ["en", "my", "ja", "th", "ko"]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://phyoedhana.me/#person",
+          "name": "Phyoe Dhana",
+          "givenName": "Phyoe",
+          "familyName": "Dhana",
+          "alternateName": [
+            "ဖြိုးဓန",
+            "ピョーダナー",
+            "표 다나",
+            "Phyoe Danna",
+            "Pdn"
+          ],
+          "url": "https://phyoedhana.me/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://phyoedhana.me/#portrait",
+            "url": "https://phyoedhana.me/images/profile-portrait.jpg",
+            "contentUrl": "https://phyoedhana.me/images/profile-portrait.jpg",
+            "width": 1440,
+            "height": 1440,
+            "caption": "Phyoe Dhana — Myanmar Documentary Filmmaker in Exile"
+          },
+          "jobTitle": [
+            "Documentary Filmmaker",
+            "Music Video Director"
+          ],
+          "hasOccupation": [
+            {
+              "@type": "Occupation",
+              "name": "Documentary Filmmaker",
+              "occupationalCategory": "27-2012.02"
+            },
+            {
+              "@type": "Occupation",
+              "name": "Music Video Director"
+            }
+          ],
+          "birthDate": "1994",
+          "birthPlace": {
+            "@type": "Country",
+            "name": "Myanmar"
+          },
+          "nationality": {
+            "@type": "Country",
+            "name": "Myanmar"
+          },
+          "homeLocation": {
+            "@type": "Place",
+            "name": "Thailand–Myanmar Border (In Exile)",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "TH"
+            }
+          },
+          "description": "Myanmar documentary filmmaker and music video director working in exile (born 1994). Former student activist detained and imprisoned during the 2015 Myanmar education reform protests; founder of Premium Records and contributing filmmaker with Docu Athan, documenting civilian resilience, displacement, human rights, and Myanmar's Spring Revolution.",
+          "knowsLanguage": ["my", "en"],
+          "knowsAbout": [
+            "Documentary Filmmaking",
+            "Human Rights Documentation",
+            "Myanmar Civil War",
+            "Spring Revolution (Myanmar)",
+            "Refugee and Internally Displaced Communities",
+            "Music Video Direction",
+            "2015 Myanmar Student Education Reform Movement"
+          ],
+          "worksFor": {
+            "@id": "https://phyoedhana.me/#premium-records"
+          },
+          "owns": {
+            "@id": "https://phyoedhana.me/#premium-records"
+          },
+          "affiliation": [
+            {
+              "@id": "https://phyoedhana.me/#premium-records"
+            },
+            {
+              "@id": "https://phyoedhana.me/#docu-athan"
+            }
+          ],
+          "sameAs": [
+            "https://www.docuathan.com/en/phyoe-dhana",
+            "https://www.docuathan.com/phyoe-dhana",
+            "https://www.docuathan.com/en/behind-civil-war",
+            "https://www.docuathan.com/behind-civil-war",
+            "https://www.youtube.com/@phyoedhana",
+            "https://www.youtube.com/playlist?list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6",
+            "https://www.facebook.com/PhyoeDhana/",
+            "https://www.instagram.com/phyoe_dhana/"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://phyoedhana.me/#premium-records",
+          "name": "Premium Records",
+          "alternateName": [
+            "Premium Record",
+            "Premium Record Visual Production"
+          ],
+          "url": "https://phyoedhana.me/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://phyoedhana.me/images/PREMIUM-record-logo.png",
+            "width": 365,
+            "height": 394
+          },
+          "founder": {
+            "@id": "https://phyoedhana.me/#person"
+          },
+          "description": "Independent documentary and music video visual production label founded in exile by Myanmar filmmaker Phyoe Dhana."
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://phyoedhana.me/#docu-athan",
+          "name": "Docu Athan",
+          "alternateName": "ドキュ・アッタン",
+          "url": "https://www.docuathan.com/",
+          "sameAs": [
+            "https://www.docuathan.com/en",
+            "https://www.youtube.com/@DocuAthan",
+            "https://www.facebook.com/docuathan/",
+            "https://www.instagram.com/docuathan/"
+          ],
+          "description": "Independent media platform supporting Myanmar journalists, documentary filmmakers, and artists."
+        },
+        {
+          "@type": "CreativeWorkSeries",
+          "@id": "https://phyoedhana.me/#work-covid19-working-class",
+          "name": "COVID-19 and the Working Class: Post-Nargis Yangon",
+          "alternateName": "ကိုဗစ်-၁၉ နှင့် အလုပ်သမားလူတန်းစား - နာဂစ်အလွန် ရန်ကုန်",
+          "creator": {
+            "@id": "https://phyoedhana.me/#person"
+          },
+          "director": {
+            "@id": "https://phyoedhana.me/#person"
+          },
+          "datePublished": "2020",
+          "genre": [
+            "Documentary",
+            "Social Issue Documentary"
+          ],
+          "inLanguage": "my",
+          "countryOfOrigin": {
+            "@type": "Country",
+            "name": "Myanmar"
+          },
+          "contentLocation": {
+            "@type": "Place",
+            "name": "Yangon, Myanmar"
+          },
+          "image": "https://phyoedhana.me/images/covid19-working-class-thumbnail.jpg",
+          "description": "A five-part documentary series focusing on the lives of five working-class families in informal settlements of Yangon, examining the compounded socioeconomic toll of COVID-19 and the lingering aftermath of Cyclone Nargis.",
+          "hasPart": [
+            { "@type": "Episode", "episodeNumber": 1, "name": "Part 1" },
+            { "@type": "Episode", "episodeNumber": 2, "name": "Part 2" },
+            { "@type": "Episode", "episodeNumber": 3, "name": "Part 3" },
+            { "@type": "Episode", "episodeNumber": 4, "name": "Part 4" },
+            { "@type": "Episode", "episodeNumber": 5, "name": "Part 5" }
+          ]
+        },
+        {
+          "@type": "Movie",
+          "@id": "https://phyoedhana.me/#work-the-shattered-dream",
+          "name": "The Shattered Dream",
+          "alternateName": [
+            "ပဲ့ကြွေခဲ့ရတဲ့ အိပ်မက်များ",
+            "夢は砕け散った -ミャンマー解放区は戦火に包まれた-"
+          ],
+          "director": {
+            "@id": "https://phyoedhana.me/#person"
+          },
+          "datePublished": "2023",
+          "duration": "PT15M1S",
+          "genre": [
+            "Documentary",
+            "Short Documentary",
+            "Human Rights"
+          ],
+          "inLanguage": "my",
+          "subtitleLanguage": ["en", "ja"],
+          "countryOfOrigin": {
+            "@type": "Country",
+            "name": "Myanmar"
+          },
+          "contentLocation": {
+            "@type": "Place",
+            "name": "Lay Kay Kaw, Karen State, Myanmar"
+          },
+          "image": "https://phyoedhana.me/images/with-children.jpg",
+          "url": "https://phyoedhana.me/#works",
+          "sameAs": "https://www.youtube.com/watch?v=AVJBYAJl3DU",
+          "description": "Ko Saw Tun, Ma Thin Zar, and their family moved to the peace-town of Lay Kay Kaw in Karen State in 2019 for their children's education and built a home of their own—until the Myanmar military invasion in December 2021 forced them to flee into displacement.",
+          "video": {
+            "@type": "VideoObject",
+            "@id": "https://phyoedhana.me/#video-the-shattered-dream",
+            "name": "The Shattered Dream (ပဲ့ကြွေခဲ့ရတဲ့ အိပ်မက်များ)",
+            "description": "Short documentary by Phyoe Dhana following a displaced family forced to flee Lay Kay Kaw, Karen State after the December 2021 military invasion.",
+            "thumbnailUrl": "https://phyoedhana.me/images/with-children.jpg",
+            "contentUrl": "https://phyoedhana.me/media/video/AVJBYAJl3DU.mp4",
+            "embedUrl": "https://www.youtube.com/embed/AVJBYAJl3DU",
+            "duration": "PT15M1S",
+            "uploadDate": "2023-01-01T00:00:00+00:00",
+            "inLanguage": "my"
+          }
+        },
+        {
+          "@type": "Movie",
+          "@id": "https://phyoedhana.me/#work-spring-hope",
+          "name": "Spring Hope",
+          "director": {
+            "@id": "https://phyoedhana.me/#person"
+          },
+          "productionCompany": {
+            "@id": "https://phyoedhana.me/#premium-records"
+          },
+          "datePublished": "2024",
+          "duration": "PT17M29S",
+          "genre": [
+            "Documentary",
+            "Short Documentary",
+            "Human Rights",
+            "LGBTQ+"
+          ],
+          "inLanguage": "my",
+          "countryOfOrigin": {
+            "@type": "Country",
+            "name": "Myanmar"
+          },
+          "image": "https://phyoedhana.me/images/spring-hope-thumbnail.jpg",
+          "url": "https://phyoedhana.me/#works",
+          "sameAs": "https://www.youtube.com/watch?v=kxu0Ahvhw-k",
+          "description": "A short documentary directed by Phyoe Dhana (Premium Records) following an LGBTQ+ comrade and the spirit of hope and resistance amidst Myanmar's Spring Revolution.",
+          "video": {
+            "@type": "VideoObject",
+            "@id": "https://phyoedhana.me/#video-spring-hope",
+            "name": "Spring Hope — Documentary Film by Phyoe Dhana",
+            "description": "Short documentary capturing hope, identity, and frontline resistance amidst Myanmar's Spring Revolution.",
+            "thumbnailUrl": "https://phyoedhana.me/images/spring-hope-thumbnail.jpg",
+            "contentUrl": "https://phyoedhana.me/media/video/kxu0Ahvhw-k.mp4",
+            "embedUrl": "https://www.youtube.com/embed/kxu0Ahvhw-k",
+            "duration": "PT17M29S",
+            "uploadDate": "2024-01-01T00:00:00+00:00",
+            "inLanguage": "my"
+          }
+        },
+        {
+          "@type": "Movie",
+          "@id": "https://phyoedhana.me/#work-behind-the-civil-war",
+          "name": "Behind the Civil War",
+          "alternateName": "内戦の裏側",
+          "director": {
+            "@id": "https://phyoedhana.me/#person"
+          },
+          "sponsor": {
+            "@id": "https://phyoedhana.me/#docu-athan"
+          },
+          "dateCreated": "2025",
+          "creativeWorkStatus": "In Production",
+          "genre": [
+            "Documentary",
+            "Feature Documentary",
+            "Human Rights"
+          ],
+          "inLanguage": "my",
+          "countryOfOrigin": {
+            "@type": "Country",
+            "name": "Myanmar"
+          },
+          "contentLocation": {
+            "@type": "Country",
+            "name": "Myanmar"
+          },
+          "image": "https://phyoedhana.me/images/shattered-dreams-poster.jpg",
+          "url": "https://www.docuathan.com/en/behind-civil-war",
+          "sameAs": [
+            "https://www.docuathan.com/en/behind-civil-war",
+            "https://www.docuathan.com/behind-civil-war"
+          ],
+          "description": "Feature-length documentary in active production by Phyoe Dhana, filming on the ground inside Myanmar over an extended period to document the everyday survival, dignity, and resilience of civilians living amid the ongoing civil war."
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
+    <!-- Enamel SVG Flag Badges & Theme Mini-Icons Sprite (keep width:0/height:0, NOT display:none) -->
+    <svg class="pd-svg-sprite" aria-hidden="true" focusable="false"
+         style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none;">
+      <defs>
+        <!-- Rounded Squircle Clip (22x22 centered in 24x24, rx=7) -->
+        <clipPath id="pd-flag-clip">
+          <rect x="1" y="1" width="22" height="22" rx="7" />
+        </clipPath>
+
+        <!-- Soft Top Specular Enamel Sheen -->
+        <linearGradient id="pd-enamel-sheen" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.36" />
+          <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.08" />
+          <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+        </linearGradient>
+
+        <!-- 3D Inner Cabochon Bevel -->
+        <linearGradient id="pd-enamel-bevel" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.46" />
+          <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06" />
+          <stop offset="100%" stop-color="#000000" stop-opacity="0.24" />
+        </linearGradient>
+
+        <!-- Hinomaru Crimson-Vermilion Jewel Gradient -->
+        <linearGradient id="pd-ja-sun" x1="0.2" y1="0.15" x2="0.85" y2="0.9">
+          <stop offset="0%" stop-color="#F02B47" />
+          <stop offset="100%" stop-color="#C81630" />
+        </linearGradient>
+
+        <!-- Reusable Enamel Gloss & Rim Overlay -->
+        <g id="pd-enamel-finish" pointer-events="none">
+          <path d="M 1 1 H 23 V 9.8 C 17.5 12.5 6.5 12.5 1 9.8 Z" fill="url(#pd-enamel-sheen)" />
+          <path d="M 1 17.8 C 6.5 20.3 17.5 20.3 23 17.8 V 23 H 1 Z" fill="#000000" fill-opacity="0.10" />
+          <rect x="1.45" y="1.45" width="21.1" height="21.1" rx="6.55" fill="none" stroke="url(#pd-enamel-bevel)" stroke-width="0.9" />
+        </g>
+      </defs>
+
+      <!-- 1. EN — English (Stylized Crisp Union Jack Enamel Badge) -->
+      <symbol id="pd-flag-en" viewBox="0 0 24 24">
+        <g clip-path="url(#pd-flag-clip)">
+          <rect x="1" y="1" width="22" height="22" fill="#18439C" />
+          <circle cx="12" cy="10" r="11" fill="#2559C7" fill-opacity="0.45" />
+          <!-- Crisp White & Ruby Saltire -->
+          <path d="M 0.5 0.5 L 23.5 23.5 M 23.5 0.5 L 0.5 23.5" stroke="#FFFFFF" stroke-width="4.5" />
+          <path d="M 0.5 0.5 L 23.5 23.5 M 23.5 0.5 L 0.5 23.5" stroke="#E3243B" stroke-width="1.85" />
+          <!-- Crisp White & Ruby Central Cross -->
+          <path d="M 12 0.5 V 23.5 M 0.5 12 H 23.5" stroke="#FFFFFF" stroke-width="6.0" />
+          <path d="M 12 0.5 V 23.5 M 0.5 12 H 23.5" stroke="#E3243B" stroke-width="3.5" />
+          <use href="#pd-enamel-finish" />
+        </g>
+        <rect class="pd-flag-ring" x="1" y="1" width="22" height="22" rx="7" fill="none"
+              stroke="var(--pd-flag-ring, rgba(255, 255, 255, 0.24))" stroke-width="0.85" />
+      </symbol>
+
+      <!-- 2. MY — Myanmar (Golden Yellow, Emerald Green, Ruby Red + Rounded-Tip 5-Point White Star) -->
+      <symbol id="pd-flag-my" viewBox="0 0 24 24">
+        <g clip-path="url(#pd-flag-clip)">
+          <rect x="1" y="1" width="22" height="7.45" fill="#F7BE16" />
+          <rect x="1" y="8.3" width="22" height="7.4" fill="#27A84C" />
+          <rect x="1" y="15.55" width="22" height="7.45" fill="#E42A38" />
+          <!-- Soft Enamel Star Drop Shadow -->
+          <polygon points="12,6.95 13.41,10.66 17.37,10.85 14.28,13.34 15.32,17.17 12,15.0 8.68,17.17 9.72,13.34 6.63,10.85 10.59,10.66"
+                   fill="#000000" fill-opacity="0.15" />
+          <!-- Cute Rounded-Point White Center Star -->
+          <polygon points="12,6.55 13.41,10.26 17.37,10.45 14.28,12.94 15.32,16.77 12,14.6 8.68,16.77 9.72,12.94 6.63,10.45 10.59,10.26"
+                   fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round" />
+          <use href="#pd-enamel-finish" />
+        </g>
+        <rect class="pd-flag-ring" x="1" y="1" width="22" height="22" rx="7" fill="none"
+              stroke="var(--pd-flag-ring, rgba(255, 255, 255, 0.24))" stroke-width="0.85" />
+      </symbol>
+
+      <!-- 3. JA — Japan (Warm Snow-Ivory Enamel + Crimson-Vermilion Hinomaru Disc with Warm Glow) -->
+      <symbol id="pd-flag-ja" viewBox="0 0 24 24">
+        <g clip-path="url(#pd-flag-clip)">
+          <rect x="1" y="1" width="22" height="22" fill="#FAF7F0" />
+          <circle cx="12" cy="12" r="9.5" fill="#FFFFFF" fill-opacity="0.65" />
+          <!-- Subtle Warm Sun Aura -->
+          <circle cx="12" cy="12" r="6.35" fill="#E6213C" fill-opacity="0.12" />
+          <!-- Crimson-Vermilion Hinomaru -->
+          <circle cx="12" cy="12" r="5.15" fill="url(#pd-ja-sun)" />
+          <ellipse cx="10.6" cy="10.25" rx="2.0" ry="1.15" transform="rotate(-28 10.6 10.25)"
+                   fill="#FF98A4" fill-opacity="0.28" />
+          <use href="#pd-enamel-finish" />
+        </g>
+        <rect class="pd-flag-ring" x="1" y="1" width="22" height="22" rx="7" fill="none"
+              stroke="var(--pd-flag-ring, rgba(255, 255, 255, 0.24))" stroke-width="0.85" />
+      </symbol>
+
+      <!-- 4. TH — Thailand (1:1:2:1:1 Crimson-Red, Pure White, Royal Navy, White, Crimson-Red) -->
+      <symbol id="pd-flag-th" viewBox="0 0 24 24">
+        <g clip-path="url(#pd-flag-clip)">
+          <rect x="1" y="1" width="22" height="22" fill="#FAF8F4" />
+          <rect x="1" y="1" width="22" height="3.7" fill="#DE2436" />
+          <rect x="1" y="8.3" width="22" height="7.4" fill="#1B2E6E" />
+          <rect x="1" y="19.3" width="22" height="3.7" fill="#DE2436" />
+          <use href="#pd-enamel-finish" />
+        </g>
+        <rect class="pd-flag-ring" x="1" y="1" width="22" height="22" rx="7" fill="none"
+              stroke="var(--pd-flag-ring, rgba(255, 255, 255, 0.24))" stroke-width="0.85" />
+      </symbol>
+
+      <!-- 5. KO — Korea (Snow-Ivory Enamel + Rotated Red/Blue Taegeuk + 4 Crisp Geon/Gon/Gam/Ri Trigrams) -->
+      <symbol id="pd-flag-ko" viewBox="0 0 24 24">
+        <g clip-path="url(#pd-flag-clip)">
+          <rect x="1" y="1" width="22" height="22" fill="#FAF8F3" />
+          <circle cx="12" cy="12.3" r="4.0" fill="#000000" fill-opacity="0.08" />
+          <!-- Primary Diagonal (+33.7deg): Taegeuk + Geon (Top-Left ☰) + Gon (Bottom-Right ☷) -->
+          <g transform="translate(12 12) rotate(33.7)">
+            <circle cx="0" cy="0" r="3.95" fill="#164A9F" />
+            <path d="M -3.95 0 A 3.95 3.95 0 0 1 3.95 0 A 1.975 1.975 0 0 0 0 0 A 1.975 1.975 0 0 1 -3.95 0 Z"
+                  fill="#E2223A" />
+            <!-- Geon (☰ 3 solid bars, upper-left) -->
+            <path d="M -5.65 -1.5 V 1.5 M -6.8 -1.5 V 1.5 M -7.95 -1.5 V 1.5"
+                  stroke="#20252E" stroke-width="0.76" stroke-linecap="round" />
+            <!-- Gon (☷ 3 broken bars, lower-right) -->
+            <path d="M 5.65 -1.5 V -0.38 M 5.65 0.38 V 1.5 M 6.8 -1.5 V -0.38 M 6.8 0.38 V 1.5 M 7.95 -1.5 V -0.38 M 7.95 0.38 V 1.5"
+                  stroke="#20252E" stroke-width="0.76" stroke-linecap="round" />
+          </g>
+          <!-- Secondary Diagonal (-33.7deg): Ri (Bottom-Left ☲) + Gam (Top-Right ☵) -->
+          <g transform="translate(12 12) rotate(-33.7)">
+            <!-- Ri (☲ solid-broken-solid, lower-left) -->
+            <path d="M -5.65 -1.5 V 1.5 M -6.8 -1.5 V -0.38 M -6.8 0.38 V 1.5 M -7.95 -1.5 V 1.5"
+                  stroke="#20252E" stroke-width="0.76" stroke-linecap="round" />
+            <!-- Gam (☵ broken-solid-broken, upper-right) -->
+            <path d="M 5.65 -1.5 V -0.38 M 5.65 0.38 V 1.5 M 6.8 -1.5 V 1.5 M 7.95 -1.5 V -0.38 M 7.95 0.38 V 1.5"
+                  stroke="#20252E" stroke-width="0.76" stroke-linecap="round" />
+          </g>
+          <use href="#pd-enamel-finish" />
+        </g>
+        <rect class="pd-flag-ring" x="1" y="1" width="22" height="22" rx="7" fill="none"
+              stroke="var(--pd-flag-ring, rgba(255, 255, 255, 0.24))" stroke-width="0.85" />
+      </symbol>
+
+      <!-- THEME ICON 1: 35mm Noir (Cute Cinema Film Reel) -->
+      <symbol id="pd-icon-noir" viewBox="0 0 18 18">
+        <circle cx="8.6" cy="9" r="6.2" fill="none" stroke="currentColor" stroke-width="1.35" />
+        <circle cx="8.6" cy="9" r="1.25" fill="currentColor" />
+        <circle cx="8.6" cy="5.25" r="1.05" fill="currentColor" />
+        <circle cx="8.6" cy="12.75" r="1.05" fill="currentColor" />
+        <circle cx="4.85" cy="9" r="1.05" fill="currentColor" />
+        <circle cx="12.35" cy="9" r="1.05" fill="currentColor" />
+        <path d="M 13.1 13.3 C 14.3 14.6 15.8 14.5 16.6 13.4" fill="none" stroke="currentColor"
+              stroke-width="1.35" stroke-linecap="round" />
+      </symbol>
+
+      <!-- THEME ICON 2: Archival Paper (Warm Editorial Sun + Parchment Folio) -->
+      <symbol id="pd-icon-archival" viewBox="0 0 18 18">
+        <circle cx="12.3" cy="5.5" r="2.05" fill="none" stroke="currentColor" stroke-width="1.35" />
+        <path d="M 12.3 1.7 V 2.45 M 15.0 2.8 L 14.45 3.35 M 16.1 5.5 H 15.35 M 15.0 8.2 L 14.45 7.65 M 9.6 2.8 L 10.15 3.35"
+              stroke="currentColor" stroke-width="1.25" stroke-linecap="round" />
+        <path d="M 8.1 5.8 H 4.2 A 1.8 1.8 0 0 0 2.4 7.6 V 13.8 A 1.8 1.8 0 0 0 4.2 15.6 H 9.8 A 1.8 1.8 0 0 0 11.6 13.8 V 9.5"
+              fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 4.8 9.7 H 7.7 M 4.8 12.5 H 9.1" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" />
+      </symbol>
+
+      <!-- THEME ICON 3: Screening Room (Projector Crescent Moon + Cinema Starlight) -->
+      <symbol id="pd-icon-midnight" viewBox="0 0 18 18">
+        <path d="M 11.54 3.56 A 6.0 6.0 0 1 0 14.44 11.54 A 5.0 5.0 0 0 1 11.54 3.56 Z"
+              fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+        <path d="M 13.8 4.1 L 14.25 5.35 L 15.5 5.8 L 14.25 6.25 L 13.8 7.5 L 13.35 6.25 L 12.1 5.8 L 13.35 5.35 Z"
+              fill="currentColor" />
+      </symbol>
+    </svg>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <!-- Cinematic Film Preloader -->
     <div class="preloader" id="preloader">
         <div class="film-preloader-screen">
@@ -76,7 +621,7 @@
                             <!-- Sweep hand -->
                             <line x1="100" y1="100" x2="100" y2="15" class="leader-sweep"/>
                         </svg>
-                        <span class="leader-number" id="countdownNum">5</span>
+                        <span class="leader-number" id="countdownNum" lang="en">5</span>
                     </div>
                 </div>
                 <!-- Film reel animation -->
@@ -111,7 +656,8 @@
                 <div class="preloader-bar">
                     <div class="preloader-bar-fill"></div>
                 </div>
-                <p class="preloader-text">THREADING FILM<span class="dot-anim">...</span></p>
+                <p class="preloader-text"><span data-i18n="preloader.threading">THREADING FILM</span><span class="dot-anim">...</span></p>
+                <button type="button" class="preloader-skip" id="preloaderSkip"><span data-i18n="preloader.skip">Skip Intro</span> <span aria-hidden="true">→</span></button>
             </div>
             <!-- Vignette -->
             <div class="film-vignette"></div>
@@ -129,25 +675,203 @@
     <nav class="navbar" id="navbar">
         <div class="nav-logo">
             <a href="#home" class="logo-link">
-                <span class="logo-mark">PD</span>
+                <span class="logo-mark" lang="en">PD</span>
                 <span class="logo-divider"></span>
-                <span class="logo-tagline">FILMMAKER</span>
+                <span class="logo-tagline" data-i18n="nav.tagline">FILMMAKER</span>
             </a>
         </div>
+
         <div class="nav-menu" id="nav-menu">
-            <a href="#home" class="nav-link active">Home</a>
-            <a href="#about" class="nav-link">About</a>
-            <a href="#works" class="nav-link">Documentaries</a>
-            <a href="#music-videos" class="nav-link">Music Videos</a>
-            <a href="#gallery" class="nav-link">Gallery</a>
-            <a href="#ongoing" class="nav-link">New Project</a>
-            <a href="#support" class="nav-link support-link">Support</a>
+            <a href="#home" class="nav-link active" data-i18n="nav.home">Home</a>
+            <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+            <a href="#works" class="nav-link" data-i18n="nav.works">Documentaries</a>
+            <a href="#music-videos" class="nav-link" data-i18n="nav.musicVideos">Music Videos</a>
+            <a href="#gallery" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+            <a href="#ongoing" class="nav-link" data-i18n="nav.ongoing">New Project</a>
+            <a href="#support" class="nav-link support-link" data-i18n="nav.support">Support</a>
+
+            <!-- MOBILE DRAWER 1-TAP INLINE 5-FLAG DOCK & THEME STRIP (visible <= 768px) -->
+            <div class="pd-mobile-dock" aria-label="Language and theme preferences">
+                <div class="pd-mobile-dock-group">
+                    <span class="pd-mobile-dock-label" data-i18n="lang.label">Language</span>
+                    <div class="pd-flag-dock" role="radiogroup" aria-label="Select language">
+                        <button type="button" class="pd-flag-dock-btn is-active" role="radio" aria-checked="true"
+                                data-lang-option="en" aria-label="English">
+                            <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-en"></use></svg>
+                            <span class="pd-flag-dock-code" lang="en">EN</span>
+                        </button>
+                        <button type="button" class="pd-flag-dock-btn" role="radio" aria-checked="false"
+                                data-lang-option="my" aria-label="မြန်မာ (Myanmar)">
+                            <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-my"></use></svg>
+                            <span class="pd-flag-dock-code" lang="my">မြန်မာ</span>
+                        </button>
+                        <button type="button" class="pd-flag-dock-btn" role="radio" aria-checked="false"
+                                data-lang-option="ja" aria-label="日本語 (Japanese)">
+                            <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-ja"></use></svg>
+                            <span class="pd-flag-dock-code" lang="ja">日本語</span>
+                        </button>
+                        <button type="button" class="pd-flag-dock-btn" role="radio" aria-checked="false"
+                                data-lang-option="th" aria-label="ไทย (Thai)">
+                            <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-th"></use></svg>
+                            <span class="pd-flag-dock-code" lang="th">ไทย</span>
+                        </button>
+                        <button type="button" class="pd-flag-dock-btn" role="radio" aria-checked="false"
+                                data-lang-option="ko" aria-label="한국어 (Korean)">
+                            <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-ko"></use></svg>
+                            <span class="pd-flag-dock-code" lang="ko">한국어</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pd-mobile-dock-group">
+                    <span class="pd-mobile-dock-label" data-i18n="theme.label">Theme</span>
+                    <div class="pd-mobile-theme-dock" role="radiogroup" aria-label="Select visual theme">
+                        <button type="button" class="pd-mobile-theme-btn is-active" role="radio" aria-checked="true"
+                                data-theme-option="noir">
+                            <svg class="pd-theme-icon" viewBox="0 0 18 18" aria-hidden="true"><use href="#pd-icon-noir"></use></svg>
+                            <span data-i18n="theme.noir">35mm Noir</span>
+                        </button>
+                        <button type="button" class="pd-mobile-theme-btn" role="radio" aria-checked="false"
+                                data-theme-option="archival">
+                            <svg class="pd-theme-icon" viewBox="0 0 18 18" aria-hidden="true"><use href="#pd-icon-archival"></use></svg>
+                            <span data-i18n="theme.archival">Archival Paper</span>
+                        </button>
+                        <button type="button" class="pd-mobile-theme-btn" role="radio" aria-checked="false"
+                                data-theme-option="midnight">
+                            <svg class="pd-theme-icon" viewBox="0 0 18 18" aria-hidden="true"><use href="#pd-icon-midnight"></use></svg>
+                            <span data-i18n="theme.midnight">Screening Room</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
         </div>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+
+        <!-- RIGHT UTILITY BAR: Immersive Theme Switcher Pill + Language Switcher Pill + Mobile Hamburger -->
+        <div class="pd-nav-utilities">
+            <!-- 1. Companion Immersive Theme Switcher Pill -->
+            <div class="pd-theme-pill" role="radiogroup" aria-label="Visual Theme">
+                <button type="button" class="pd-theme-btn is-active" role="radio" aria-checked="true"
+                        data-theme-option="noir" title="35mm Noir — Cinematic Darkroom">
+                    <svg class="pd-theme-icon" viewBox="0 0 18 18" aria-hidden="true"><use href="#pd-icon-noir"></use></svg>
+                    <span class="pd-theme-btn-label" data-i18n="theme.noir">35mm Noir</span>
+                </button>
+
+                <button type="button" class="pd-theme-btn" role="radio" aria-checked="false"
+                        data-theme-option="archival" title="Archival Paper — Daylight Editorial">
+                    <svg class="pd-theme-icon" viewBox="0 0 18 18" aria-hidden="true"><use href="#pd-icon-archival"></use></svg>
+                    <span class="pd-theme-btn-label" data-i18n="theme.archival">Archival Paper</span>
+                </button>
+
+                <button type="button" class="pd-theme-btn" role="radio" aria-checked="false"
+                        data-theme-option="midnight" title="Screening Room — Midnight Projection">
+                    <svg class="pd-theme-icon" viewBox="0 0 18 18" aria-hidden="true"><use href="#pd-icon-midnight"></use></svg>
+                    <span class="pd-theme-btn-label" data-i18n="theme.midnight">Screening Room</span>
+                </button>
+            </div>
+
+            <!-- 2. Jewel-Like Language Switcher Pill + Glassmorphic Floating Popover -->
+            <div class="pd-lang-switcher" id="pdLangSwitcher">
+                <button type="button"
+                        class="pd-lang-trigger"
+                        id="pdLangTrigger"
+                        aria-haspopup="menu"
+                        aria-expanded="false"
+                        aria-controls="pdLangMenu"
+                        aria-label="Language: English">
+                    <span class="pd-lang-trigger-flag">
+                        <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true">
+                            <use id="pdActiveFlagUse" href="#pd-flag-en"></use>
+                        </svg>
+                    </span>
+                    <span class="pd-lang-trigger-code" id="pdActiveLangCode" lang="en">EN</span>
+                    <svg class="pd-lang-chevron" viewBox="0 0 12 12" aria-hidden="true">
+                        <path d="M 2.5 4.5 L 6 8 L 9.5 4.5" fill="none" stroke="currentColor"
+                              stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <!-- Floating Glassmorphic Popover Menu -->
+                <div class="pd-lang-popover"
+                     id="pdLangMenu"
+                     role="menu"
+                     aria-labelledby="pdLangTrigger"
+                     hidden>
+                    <div class="pd-lang-popover-header">
+                        <span class="pd-lang-popover-kicker" data-i18n="lang.label">Language</span>
+                        <span class="pd-lang-popover-meta" lang="en">5 EDITIONS</span>
+                    </div>
+
+                    <div class="pd-lang-grid">
+                        <button type="button" class="pd-lang-item is-active" role="menuitemradio" aria-checked="true"
+                                data-lang-option="en" data-lang-code="EN" data-lang-native="English">
+                            <span class="pd-lang-item-flag">
+                                <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-en"></use></svg>
+                            </span>
+                            <span class="pd-lang-item-text">
+                                <span class="pd-lang-native" lang="en">English</span>
+                                <span class="pd-lang-sub" lang="en">International · EN</span>
+                            </span>
+                            <span class="pd-lang-check" aria-hidden="true"></span>
+                        </button>
+
+                        <button type="button" class="pd-lang-item" role="menuitemradio" aria-checked="false"
+                                data-lang-option="my" data-lang-code="MY" data-lang-native="မြန်မာ">
+                            <span class="pd-lang-item-flag">
+                                <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-my"></use></svg>
+                            </span>
+                            <span class="pd-lang-item-text">
+                                <span class="pd-lang-native" lang="my">မြန်မာ</span>
+                                <span class="pd-lang-sub" lang="en">Myanmar · MY</span>
+                            </span>
+                            <span class="pd-lang-check" aria-hidden="true"></span>
+                        </button>
+
+                        <button type="button" class="pd-lang-item" role="menuitemradio" aria-checked="false"
+                                data-lang-option="ja" data-lang-code="JA" data-lang-native="日本語">
+                            <span class="pd-lang-item-flag">
+                                <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-ja"></use></svg>
+                            </span>
+                            <span class="pd-lang-item-text">
+                                <span class="pd-lang-native" lang="ja">日本語</span>
+                                <span class="pd-lang-sub" lang="en">Japanese · JA</span>
+                            </span>
+                            <span class="pd-lang-check" aria-hidden="true"></span>
+                        </button>
+
+                        <button type="button" class="pd-lang-item" role="menuitemradio" aria-checked="false"
+                                data-lang-option="th" data-lang-code="TH" data-lang-native="ไทย">
+                            <span class="pd-lang-item-flag">
+                                <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-th"></use></svg>
+                            </span>
+                            <span class="pd-lang-item-text">
+                                <span class="pd-lang-native" lang="th">ไทย</span>
+                                <span class="pd-lang-sub" lang="en">Thai · TH</span>
+                            </span>
+                            <span class="pd-lang-check" aria-hidden="true"></span>
+                        </button>
+
+                        <button type="button" class="pd-lang-item" role="menuitemradio" aria-checked="false"
+                                data-lang-option="ko" data-lang-code="KO" data-lang-native="한국어">
+                            <span class="pd-lang-item-flag">
+                                <svg class="pd-flag-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#pd-flag-ko"></use></svg>
+                            </span>
+                            <span class="pd-lang-item-text">
+                                <span class="pd-lang-native" lang="ko">한국어</span>
+                                <span class="pd-lang-sub" lang="en">Korean · KO</span>
+                            </span>
+                            <span class="pd-lang-check" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Hamburger Toggle -->
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" data-i18n-aria="nav.toggleAria">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
     </nav>
 
     <!-- Hero Section -->
@@ -177,20 +901,20 @@
             <div class="vf-crosshair"></div>
             <div class="vf-rec">
                 <span class="rec-dot"></span>
-                <span class="rec-text">REC</span>
+                <span class="rec-text" lang="en" data-i18n="hero.rec">REC</span>
             </div>
-            <div class="vf-timecode">00:00:00:00</div>
-            <div class="vf-focal">f/2.8 · 24mm · ISO 800</div>
+            <div class="vf-timecode" lang="en">00:00:00:00</div>
+            <div class="vf-focal" lang="en">f/2.8 · 24mm · ISO 800</div>
         </div>
         
         <div class="hero-content">
             <div class="hero-subtitle reveal-text">
                 <span class="line"></span>
-                <span>Documentary Filmmaker • Music Video Director</span>
+                <span data-i18n="hero.subtitle">Documentary Filmmaker • Music Video Director</span>
                 <span class="line"></span>
             </div>
             
-            <h1 class="hero-title glitch-hover" data-text="Phyoe Dhana">
+            <h1 class="hero-title glitch-hover" data-text="Phyoe Dhana" lang="en">
                 <span class="title-line">
                     <span class="word" data-delay="0">Phyoe</span>
                 </span>
@@ -199,18 +923,16 @@
                 </span>
             </h1>
             
-            <p class="hero-tagline typewriter">
-                "Capturing truth in the shadows of resistance"
-            </p>
+            <p class="hero-tagline typewriter" data-i18n="hero.tagline">"Capturing truth in the shadows of resistance"</p>
             
             <div class="hero-badge documentary-badge premium-records-badge">
-                <div class="pr-logo">
-                    <span class="pr-initials">PR</span>
-                    <span class="pr-script">Premium Record</span>
+                <div class="pr-logo" lang="en">
+                    <span class="pr-initials" lang="en">PR</span>
+                    <span class="pr-script" lang="en">Premium Record</span>
                 </div>
                 <div class="badge-content">
-                    <span>Founder of</span>
-                    <strong>VISUAL PRODUCTION</strong>
+                    <span data-i18n="hero.badgeFounder">Founder of</span>
+                    <strong data-i18n="hero.badgeProduction">VISUAL PRODUCTION</strong>
                 </div>
             </div>
             
@@ -232,7 +954,7 @@
             
             <div class="hero-cta">
                 <a href="#works" class="btn btn-primary btn-shine">
-                    <span class="btn-text">Explore Works</span>
+                    <span class="btn-text" data-i18n="hero.ctaWorks">Explore Works</span>
                     <span class="btn-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -240,7 +962,7 @@
                     </span>
                 </a>
                 <a href="#music-videos" class="btn btn-ghost">
-                    <span class="btn-text">Music Videos</span>
+                    <span class="btn-text" data-i18n="hero.ctaMv">Music Videos</span>
                 </a>
             </div>
             
@@ -261,7 +983,7 @@
             <div class="scroll-mouse">
                 <div class="scroll-wheel"></div>
             </div>
-            <span>Scroll to explore</span>
+            <span data-i18n="hero.scroll">Scroll to explore</span>
             <div class="scroll-arrows">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
@@ -280,11 +1002,11 @@
             <div class="section-header">
                 <div class="section-tag">
                     <span class="tag-line"></span>
-                    <span class="section-number">01</span>
-                    <span class="tag-label">CHAPTER ONE</span>
+                    <span class="section-number" lang="en">01</span>
+                    <span class="tag-label" data-i18n="about.tag">CHAPTER ONE</span>
                 </div>
                 <h2 class="section-title">
-                    <span class="title-accent">The</span> Filmmaker
+                    <span class="title-accent" data-i18n="about.titleAccent">The</span> <span data-i18n="about.titleMain">Filmmaker</span>
                 </h2>
             </div>
             
@@ -298,7 +1020,7 @@
                         <div class="film-border-top"></div>
                         <div class="film-border-bottom"></div>
                         <div class="about-image">
-                            <img src="images/profile-portrait.jpg" alt="Phyoe Dhana - Documentary Filmmaker" class="profile-photo" width="640" height="800">
+                            <img src="images/profile-portrait.jpg" alt="Phyoe Dhana - Documentary Filmmaker" data-i18n-alt="about.photoAlt" class="profile-photo" width="1440" height="1440">
                             <div class="image-overlay-effect"></div>
                         </div>
                         <div class="viewfinder-marks">
@@ -307,10 +1029,10 @@
                             <span class="mark mark-left"></span>
                             <span class="mark mark-right"></span>
                         </div>
-                        <div class="frame-label">SHOT ON — 35mm</div>
+                        <div class="frame-label" data-i18n="about.shotOn">SHOT ON — 35mm</div>
                     </div>
                     <div class="floating-badge pulse-glow">
-                        <span class="badge-text">Born<br>1994<br>Myanmar</span>
+                        <span class="badge-text" data-i18n-html="about.bornBadgeHtml">Born<br>1994<br>Myanmar</span>
                     </div>
                     <div class="floating-film-strip"></div>
                 </div>
@@ -320,58 +1042,49 @@
                         <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
                         </svg>
-                        <p class="quote">
-                            In the face of oppression, stories become our most powerful weapon. 
-                            Every frame I capture is a testament to the resilience of my people—
-                            those who refuse to be silenced.
-                        </p>
+                        <p class="quote" data-i18n="about.quote">In the face of oppression, stories become our most powerful weapon. Every frame I capture is a testament to the resilience of my people—those who refuse to be silenced.</p>
                     </div>
                     
                     <div class="about-timeline">
                         <div class="timeline-item">
-                            <span class="timeline-year">2015</span>
-                            <p>Detained and imprisoned during education reform protests as a student activist</p>
+                            <span class="timeline-year" data-i18n="about.tl1Year">2015</span>
+                            <p data-i18n="about.tl1Text">Detained and imprisoned during education reform protests as a student activist</p>
                         </div>
                         <div class="timeline-item">
-                            <span class="timeline-year">2021</span>
-                            <p>Joined protests in Yangon after the military coup, later fled to Lay Kay Kaw in Karen State</p>
+                            <span class="timeline-year" data-i18n="about.tl2Year">2021</span>
+                            <p data-i18n="about.tl2Text">Joined protests in Yangon after the military coup, later fled to Lay Kay Kaw in Karen State</p>
                         </div>
                         <div class="timeline-item">
-                            <span class="timeline-year">2021</span>
-                            <p>Escaped to Thailand when the military invaded Lay Kay Kaw</p>
+                            <span class="timeline-year" data-i18n="about.tl3Year">2021</span>
+                            <p data-i18n="about.tl3Text">Escaped to Thailand when the military invaded Lay Kay Kaw</p>
                         </div>
                         <div class="timeline-item highlight">
-                            <span class="timeline-year">Now</span>
-                            <p>Founder of <strong>Premium Records</strong> • Documentary Filmmaker in Exile</p>
+                            <span class="timeline-year" data-i18n="about.tl4Year">Now</span>
+                            <p data-i18n-html="about.tl4TextHtml">Founder of <strong>Premium Records</strong> • Documentary Filmmaker in Exile</p>
                         </div>
                     </div>
                     
-                    <p class="about-description">
-                        As a <strong>documentary filmmaker and music video director from Myanmar</strong>, I document 
-                        the untold stories of resistance, hope, and human dignity. Working from exile, I continue 
-                        to shine light on the struggles of ordinary people caught in extraordinary circumstances—
-                        from the aftermath of natural disasters to the ongoing fight for freedom and justice.
-                    </p>
+                    <p class="about-description" data-i18n-html="about.descriptionHtml">As a <strong>documentary filmmaker and music video director from Myanmar</strong>, I document the untold stories of resistance, hope, and human dignity. Working from exile, I continue to shine light on the struggles of ordinary people caught in extraordinary circumstances—from the aftermath of natural disasters to the ongoing fight for freedom and justice.</p>
                     
                     <div class="about-stats">
                         <div class="stat-item">
-                            <span class="stat-number" data-target="18">18+</span>
-                            <span class="stat-label">Music Videos</span>
+                            <span class="stat-number" data-target="18" lang="en">18+</span>
+                            <span class="stat-label" data-i18n="about.stat1Label">Music Videos</span>
                         </div>
                         <div class="stat-item">
-                            <span class="stat-number" data-target="3">3+</span>
-                            <span class="stat-label">Documentaries</span>
+                            <span class="stat-number" data-target="3" lang="en">3+</span>
+                            <span class="stat-label" data-i18n="about.stat2Label">Documentaries</span>
                         </div>
                         <div class="stat-item">
-                            <span class="stat-number">∞</span>
-                            <span class="stat-label">Stories to Tell</span>
+                            <span class="stat-number" lang="en">∞</span>
+                            <span class="stat-label" data-i18n="about.stat3Label">Stories to Tell</span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
         
-        <div class="about-bg-text" aria-hidden="true">TRUTH</div>
+        <div class="about-bg-text" aria-hidden="true" data-i18n="about.bgWatermark">TRUTH</div>
     </section>
 
     <!-- Film Strip Divider -->
@@ -383,11 +1096,11 @@
             <div class="section-header">
                 <div class="section-tag">
                     <span class="tag-line"></span>
-                    <span class="section-number">02</span>
-                    <span class="tag-label">FILMOGRAPHY</span>
+                    <span class="section-number" lang="en">02</span>
+                    <span class="tag-label" data-i18n="works.tag">FILMOGRAPHY</span>
                 </div>
                 <h2 class="section-title">
-                    <span class="title-accent">Documentary</span> Works
+                    <span class="title-accent" data-i18n="works.titleAccent">Documentary</span> <span data-i18n="works.titleMain">Works</span>
                 </h2>
             </div>
             
@@ -396,25 +1109,22 @@
                     <div class="work-card-inner">
                         <div class="work-visual">
                             <div class="work-thumbnail">
-                                <div class="thumbnail-overlay">
-                                    <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg></span>
-                                </div>
-                                <img src="images/covid19-working-class-thumbnail.jpg" alt="COVID-19 and the Working Class: Post-Nargis Yangon - Documentary Series by Phyoe Dhana" class="thumbnail-image" loading="lazy" width="1280" height="720">
+                                <img src="images/covid19-working-class-thumbnail.jpg" alt="COVID-19 and the Working Class: Post-Nargis Yangon - Documentary Series by Phyoe Dhana" data-i18n-alt="works.c1.title" class="thumbnail-image" loading="lazy" width="1280" height="720">
                             </div>
-                            <div class="work-year"><span>2020</span></div>
+                            <div class="work-year"><span lang="en">2020</span></div>
                         </div>
                         <div class="work-info">
                             <div class="work-meta">
-                                <span class="work-type">Documentary Series</span>
-                                <span class="work-parts">5 Parts</span>
+                                <span class="work-type" data-i18n="works.c1.type">Documentary Series</span>
+                                <span class="work-parts" data-i18n="works.c1.parts">5 Parts</span>
                             </div>
-                            <h3 class="work-title">COVID-19 and the Working Class: Post-Nargis Yangon</h3>
-                            <p class="work-description">A five-part documentary series focusing on the lives of five families residing in the slum areas of Yangon, detailing the intertwined impact of COVID-19 and the aftermath of Cyclone Nargis.</p>
+                            <h3 class="work-title" data-i18n="works.c1.title">COVID-19 and the Working Class: Post-Nargis Yangon</h3>
+                            <p class="work-description" data-i18n="works.c1.desc">A five-part documentary series focusing on the lives of five families residing in the slum areas of Yangon, detailing the intertwined impact of COVID-19 and the aftermath of Cyclone Nargis.</p>
                             <div class="work-tags">
-                                <span class="tag">Yangon</span>
-                                <span class="tag">COVID-19</span>
-                                <span class="tag">Cyclone Nargis</span>
-                                <span class="tag">Working Class</span>
+                                <span class="tag" data-i18n="works.c1.t1">Yangon</span>
+                                <span class="tag" data-i18n="works.c1.t2">COVID-19</span>
+                                <span class="tag" data-i18n="works.c1.t3">Cyclone Nargis</span>
+                                <span class="tag" data-i18n="works.c1.t4">Working Class</span>
                             </div>
                         </div>
                     </div>
@@ -425,11 +1135,12 @@
                      data-poster="images/with-children.jpg"
                      data-preview="media/preview/AVJBYAJl3DU.mp4"
                      data-youtube="https://www.youtube.com/watch?v=AVJBYAJl3DU"
-                     data-title="The Shattered Dream">
+                     data-title="The Shattered Dream"
+                     data-i18n-title="works.c2.title">
                     <div class="work-card-inner">
                         <div class="work-visual">
                             <div class="work-thumbnail mv-embed-wrapper">
-                                <img src="images/with-children.jpg" alt="The Shattered Dream - Documentary Film by Phyoe Dhana" class="mv-poster" loading="lazy" width="1280" height="720">
+                                <img src="images/with-children.jpg" alt="The Shattered Dream - Documentary Film by Phyoe Dhana" data-i18n-alt="works.c2.title" class="mv-poster" loading="lazy" width="1920" height="1080">
                                 <video class="mv-preview" muted loop playsinline preload="none" data-preview-src="media/preview/AVJBYAJl3DU.mp4" aria-hidden="true" tabindex="-1"></video>
                                 <div class="mv-play-overlay">
                                     <span class="mv-play-btn" aria-hidden="true">
@@ -437,24 +1148,24 @@
                                     </span>
                                 </div>
                             </div>
-                            <div class="work-year"><span>2023</span></div>
+                            <div class="work-year"><span lang="en">2023</span></div>
                         </div>
                         <div class="work-info">
                             <div class="work-meta">
-                                <span class="work-type">Documentary Film</span>
-                                <span class="work-parts">Feature</span>
+                                <span class="work-type" data-i18n="works.c2.type">Documentary Film</span>
+                                <span class="work-parts" data-i18n="works.c2.parts">Feature</span>
                             </div>
-                            <h3 class="work-title">The Shattered Dream</h3>
-                            <p class="work-description">Ko Saw Tun, Ma Thin Zar and their family reached Lay Kay Kaw in 2019 for their children's education. They built their house and lived their dreams. When the military invaded, they had to flee. A story of hope, displacement, and resilience.</p>
+                            <h3 class="work-title" data-i18n="works.c2.title">The Shattered Dream</h3>
+                            <p class="work-description" data-i18n="works.c2.desc">Ko Saw Tun, Ma Thin Zar and their family reached Lay Kay Kaw in 2019 for their children's education. They built their house and lived their dreams. When the military invaded, they had to flee. A story of hope, displacement, and resilience.</p>
                             <div class="work-tags">
-                                <span class="tag">Refugees</span>
-                                <span class="tag">Lay Kay Kaw</span>
-                                <span class="tag">Karen State</span>
-                                <span class="tag">Family</span>
+                                <span class="tag" data-i18n="works.c2.t1">Refugees</span>
+                                <span class="tag" data-i18n="works.c2.t2">Lay Kay Kaw</span>
+                                <span class="tag" data-i18n="works.c2.t3">Karen State</span>
+                                <span class="tag" data-i18n="works.c2.t4">Family</span>
                             </div>
                             <a href="https://www.youtube.com/watch?v=AVJBYAJl3DU" target="_blank" rel="noopener noreferrer" class="work-watch-link">
                                 <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                                <span>Watch on YouTube</span>
+                                <span data-i18n="common.watchYoutube">Watch on YouTube</span>
                             </a>
                         </div>
                     </div>
@@ -464,12 +1175,13 @@
                      data-video="media/video/kxu0Ahvhw-k.mp4"
                      data-poster="images/spring-hope-thumbnail.jpg"
                      data-preview="media/preview/kxu0Ahvhw-k.mp4"
-                     data-youtube="https://youtu.be/kxu0Ahvhw-k"
-                     data-title="Spring Hope">
+                     data-youtube="https://www.youtube.com/watch?v=kxu0Ahvhw-k"
+                     data-title="Spring Hope"
+                     data-i18n-title="works.c3.title">
                     <div class="work-card-inner">
                         <div class="work-visual">
                             <div class="work-thumbnail mv-embed-wrapper">
-                                <img src="images/spring-hope-thumbnail.jpg" alt="Spring Hope - Documentary Film by Phyoe Dhana" class="mv-poster" loading="lazy" width="1280" height="720">
+                                <img src="images/spring-hope-thumbnail.jpg" alt="Spring Hope - Documentary Film by Phyoe Dhana" data-i18n-alt="works.c3.title" class="mv-poster" loading="lazy" width="900" height="506">
                                 <video class="mv-preview" muted loop playsinline preload="none" data-preview-src="media/preview/kxu0Ahvhw-k.mp4" aria-hidden="true" tabindex="-1"></video>
                                 <div class="mv-play-overlay">
                                     <span class="mv-play-btn" aria-hidden="true">
@@ -477,23 +1189,23 @@
                                     </span>
                                 </div>
                             </div>
-                            <div class="work-year"><span>2024</span></div>
+                            <div class="work-year"><span lang="en">2024</span></div>
                         </div>
                         <div class="work-info">
                             <div class="work-meta">
-                                <span class="work-type">Documentary Film</span>
-                                <span class="work-parts">Short Film</span>
+                                <span class="work-type" data-i18n="works.c3.type">Documentary Film</span>
+                                <span class="work-parts" data-i18n="works.c3.parts">Short Film</span>
                             </div>
-                            <h3 class="work-title">Spring Hope</h3>
-                            <p class="work-description">A documentary film capturing the essence of hope and resistance amidst the spring revolution.</p>
+                            <h3 class="work-title" data-i18n="works.c3.title">Spring Hope</h3>
+                            <p class="work-description" data-i18n="works.c3.desc">A documentary film capturing the essence of hope and resistance amidst the spring revolution.</p>
                             <div class="work-tags">
-                                <span class="tag">Revolution</span>
-                                <span class="tag">Hope</span>
-                                <span class="tag">Myanmar</span>
+                                <span class="tag" data-i18n="works.c3.t1">Revolution</span>
+                                <span class="tag" data-i18n="works.c3.t2">Hope</span>
+                                <span class="tag" data-i18n="works.c3.t3">Myanmar</span>
                             </div>
-                            <a href="https://youtu.be/kxu0Ahvhw-k" target="_blank" rel="noopener noreferrer" class="work-watch-link">
+                            <a href="https://www.youtube.com/watch?v=kxu0Ahvhw-k" target="_blank" rel="noopener noreferrer" class="work-watch-link">
                                 <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                                <span>Watch on YouTube</span>
+                                <span data-i18n="common.watchYoutube">Watch on YouTube</span>
                             </a>
                         </div>
                     </div>
@@ -502,30 +1214,32 @@
                 <article class="work-card" data-year="2025">
                     <div class="work-card-inner">
                         <div class="work-visual">
-                            <div class="work-thumbnail">
-                                <div class="thumbnail-overlay">
-                                    <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg></span>
+                            <a href="https://www.docuathan.com/en/behind-civil-war" target="_blank" rel="noopener noreferrer" class="work-thumbnail-link" aria-label="Behind the Civil War on Docu Athan" style="display: block;">
+                                <div class="work-thumbnail">
+                                    <div class="thumbnail-overlay">
+                                        <span class="play-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 0;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
+                                    </div>
+                                    <img src="images/shattered-dreams-poster.jpg" alt="Behind the Civil War - New Documentary Project by Phyoe Dhana" data-i18n-alt="works.c4.title" class="thumbnail-image" loading="lazy" width="1080" height="607">
                                 </div>
-                                <img src="images/shattered-dreams-poster.jpg" alt="Behind the Civil War - New Documentary Project by Phyoe Dhana" class="thumbnail-image" loading="lazy" width="1080" height="607">
-                            </div>
-                            <div class="work-year"><span>2025</span></div>
+                            </a>
+                            <div class="work-year"><span lang="en">2025</span></div>
                         </div>
                         <div class="work-info">
                             <div class="work-meta">
-                                <span class="work-type">Documentary Film</span>
-                                <span class="work-parts">Feature-Length</span>
+                                <span class="work-type" data-i18n="works.c4.type">Documentary Film</span>
+                                <span class="work-parts" data-i18n="works.c4.parts">Feature-Length</span>
                             </div>
-                            <h3 class="work-title">Behind the Civil War</h3>
-                            <p class="work-description">A new documentary project documenting the lives of civilians living amid Myanmar's ongoing civil war. Phyoe Dhana travels to Myanmar for an extended period to capture the reality on the ground, producing a feature-length documentary about resilience and survival.</p>
+                            <h3 class="work-title" data-i18n="works.c4.title">Behind the Civil War</h3>
+                            <p class="work-description" data-i18n="works.c4.desc">A new documentary project documenting the lives of civilians living amid Myanmar's ongoing civil war. Phyoe Dhana travels to Myanmar for an extended period to capture the reality on the ground, producing a feature-length documentary about resilience and survival.</p>
                             <div class="work-tags">
-                                <span class="tag">Civil War</span>
-                                <span class="tag">Myanmar</span>
-                                <span class="tag">Civilians</span>
-                                <span class="tag">New Release</span>
+                                <span class="tag" data-i18n="works.c4.t1">Civil War</span>
+                                <span class="tag" data-i18n="works.c4.t2">Myanmar</span>
+                                <span class="tag" data-i18n="works.c4.t3">Civilians</span>
+                                <span class="tag" data-i18n="works.c4.t4">New Release</span>
                             </div>
                             <a href="https://www.docuathan.com/en/behind-civil-war" target="_blank" rel="noopener noreferrer" class="work-watch-link">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                                <span>View on Docu Athan</span>
+                                <span data-i18n="common.viewDocuAthan">View on Docu Athan</span>
                             </a>
                         </div>
                     </div>
@@ -543,11 +1257,11 @@
             <div class="section-header">
                 <div class="section-tag">
                     <span class="tag-line"></span>
-                    <span class="section-number">03</span>
-                    <span class="tag-label">MUSIC DIRECTION</span>
+                    <span class="section-number" lang="en">03</span>
+                    <span class="tag-label" data-i18n="mv.tag">MUSIC DIRECTION</span>
                 </div>
-                <h2 class="section-title"><span class="title-accent">Music</span> Videos</h2>
-                <p class="section-subtitle">18 Music Videos • Revolution Through Art • Premium Records</p>
+                <h2 class="section-title"><span class="title-accent" data-i18n="mv.titleAccent">Music</span> <span data-i18n="mv.titleMain">Videos</span></h2>
+                <p class="section-subtitle" data-i18n="mv.subtitle">18 Music Videos • Revolution Through Art • Premium Records</p>
             </div>
             
             <div class="mv-embed-grid">
@@ -556,9 +1270,10 @@
                      data-poster="media/poster/3J_mloxH2FE.jpg"
                      data-preview="media/preview/3J_mloxH2FE.mp4"
                      data-youtube="https://www.youtube.com/watch?v=3J_mloxH2FE&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6"
-                     data-title="Spring - Not Yet Finished">
+                     data-title="Spring - Not Yet Finished"
+                     data-i18n-title="mv.m1.title">
                     <div class="mv-embed-wrapper">
-                        <img class="mv-poster" src="media/poster/3J_mloxH2FE.jpg" alt="Spring - Not Yet Finished" loading="lazy" width="1280" height="720">
+                        <img class="mv-poster" src="media/poster/3J_mloxH2FE.jpg" alt="Spring - Not Yet Finished" data-i18n-alt="mv.m1.title" loading="lazy" width="1280" height="720">
                         <video class="mv-preview" muted loop playsinline preload="none" data-preview-src="media/preview/3J_mloxH2FE.mp4" aria-hidden="true" tabindex="-1"></video>
                         <div class="mv-play-overlay">
                             <span class="mv-play-btn" aria-hidden="true">
@@ -567,12 +1282,12 @@
                         </div>
                     </div>
                     <div class="mv-embed-info">
-                        <span class="mv-label">Featured</span>
-                        <h3 class="mv-title">Spring - Not Yet Finished</h3>
-                        <p class="mv-description">Young people who took up arms to resist oppression after the 2021 coup. The "Spring Revolution" continues. Dedicated to those who gave their lives for freedom.</p>
+                        <span class="mv-label" data-i18n="mv.m1.label">Featured</span>
+                        <h3 class="mv-title" data-i18n="mv.m1.title">Spring - Not Yet Finished</h3>
+                        <p class="mv-description" data-i18n="mv.m1.desc">Young people who took up arms to resist oppression after the 2021 coup. The "Spring Revolution" continues. Dedicated to those who gave their lives for freedom.</p>
                         <a href="https://www.youtube.com/watch?v=3J_mloxH2FE&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6" target="_blank" rel="noopener noreferrer" class="mv-youtube-link">
                             <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                            <span>Watch on YouTube</span>
+                            <span data-i18n="common.watchYoutube">Watch on YouTube</span>
                         </a>
                     </div>
                 </div>
@@ -581,9 +1296,10 @@
                      data-poster="media/poster/xUidN_b7Prk.jpg"
                      data-preview="media/preview/xUidN_b7Prk.mp4"
                      data-youtube="https://www.youtube.com/watch?v=xUidN_b7Prk&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6"
-                     data-title="Lay Kay Kaw Paris">
+                     data-title="Lay Kay Kaw Paris"
+                     data-i18n-title="mv.m2.title">
                     <div class="mv-embed-wrapper">
-                        <img class="mv-poster" src="media/poster/xUidN_b7Prk.jpg" alt="Lay Kay Kaw Paris" loading="lazy" width="1280" height="720">
+                        <img class="mv-poster" src="media/poster/xUidN_b7Prk.jpg" alt="Lay Kay Kaw Paris" data-i18n-alt="mv.m2.title" loading="lazy" width="1280" height="720">
                         <video class="mv-preview" muted loop playsinline preload="none" data-preview-src="media/preview/xUidN_b7Prk.mp4" aria-hidden="true" tabindex="-1"></video>
                         <div class="mv-play-overlay">
                             <span class="mv-play-btn" aria-hidden="true">
@@ -592,12 +1308,12 @@
                         </div>
                     </div>
                     <div class="mv-embed-info">
-                        <span class="mv-label">Hope</span>
-                        <h3 class="mv-title">Lay Kay Kaw Paris</h3>
-                        <p class="mv-description">A music video for the city as beautiful as Paris, and for our hope of reconstruction.</p>
+                        <span class="mv-label" data-i18n="mv.m2.label">Hope</span>
+                        <h3 class="mv-title" data-i18n="mv.m2.title">Lay Kay Kaw Paris</h3>
+                        <p class="mv-description" data-i18n="mv.m2.desc">A music video for the city as beautiful as Paris, and for our hope of reconstruction.</p>
                         <a href="https://www.youtube.com/watch?v=xUidN_b7Prk&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6" target="_blank" rel="noopener noreferrer" class="mv-youtube-link">
                             <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                            <span>Watch on YouTube</span>
+                            <span data-i18n="common.watchYoutube">Watch on YouTube</span>
                         </a>
                     </div>
                 </div>
@@ -606,9 +1322,10 @@
                      data-poster="media/poster/yHz4wH3KTA4.jpg"
                      data-preview="media/preview/yHz4wH3KTA4.mp4"
                      data-youtube="https://www.youtube.com/watch?v=yHz4wH3KTA4&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6"
-                     data-title="The Rebel Riot - ¡A las Barricadas">
+                     data-title="The Rebel Riot - ¡A las Barricadas"
+                     data-i18n-title="mv.m3.title">
                     <div class="mv-embed-wrapper">
-                        <img class="mv-poster" src="media/poster/yHz4wH3KTA4.jpg" alt="The Rebel Riot - A las Barricadas" loading="lazy" width="1280" height="720">
+                        <img class="mv-poster" src="media/poster/yHz4wH3KTA4.jpg" alt="The Rebel Riot - A las Barricadas" data-i18n-alt="mv.m3.title" loading="lazy" width="1280" height="720">
                         <video class="mv-preview" muted loop playsinline preload="none" data-preview-src="media/preview/yHz4wH3KTA4.mp4" aria-hidden="true" tabindex="-1"></video>
                         <div class="mv-play-overlay">
                             <span class="mv-play-btn" aria-hidden="true">
@@ -617,12 +1334,12 @@
                         </div>
                     </div>
                     <div class="mv-embed-info">
-                        <span class="mv-label">Punk</span>
-                        <h3 class="mv-title">¡A las Barricadas</h3>
-                        <p class="mv-description">The Rebel Riot - Punk Version 2025. Revolutionary anthem for the resistance.</p>
+                        <span class="mv-label" data-i18n="mv.m3.label">Punk</span>
+                        <h3 class="mv-title" data-i18n="mv.m3.title">¡A las Barricadas</h3>
+                        <p class="mv-description" data-i18n="mv.m3.desc">The Rebel Riot - Punk Version 2025. Revolutionary anthem for the resistance.</p>
                         <a href="https://www.youtube.com/watch?v=yHz4wH3KTA4&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6" target="_blank" rel="noopener noreferrer" class="mv-youtube-link">
                             <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                            <span>Watch on YouTube</span>
+                            <span data-i18n="common.watchYoutube">Watch on YouTube</span>
                         </a>
                     </div>
                 </div>
@@ -631,9 +1348,10 @@
                      data-poster="media/poster/GwTMFYgY27M.jpg"
                      data-preview="media/preview/GwTMFYgY27M.mp4"
                      data-youtube="https://www.youtube.com/watch?v=GwTMFYgY27M&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6"
-                     data-title="နေမဝင်ခင် နေကွယ်သွားတဲ့နေ့">
+                     data-title="နေမဝင်ခင် နေကွယ်သွားတဲ့နေ့"
+                     data-i18n-title="mv.m4.title">
                     <div class="mv-embed-wrapper">
-                        <img class="mv-poster" src="media/poster/GwTMFYgY27M.jpg" alt="နေမဝင်ခင် နေကွယ်သွားတဲ့နေ့" loading="lazy" width="1280" height="720">
+                        <img class="mv-poster" src="media/poster/GwTMFYgY27M.jpg" alt="နေမဝင်ခင် နေကွယ်သွားတဲ့နေ့" data-i18n-alt="mv.m4.title" loading="lazy" width="1280" height="720">
                         <video class="mv-preview" muted loop playsinline preload="none" data-preview-src="media/preview/GwTMFYgY27M.mp4" aria-hidden="true" tabindex="-1"></video>
                         <div class="mv-play-overlay">
                             <span class="mv-play-btn" aria-hidden="true">
@@ -642,12 +1360,12 @@
                         </div>
                     </div>
                     <div class="mv-embed-info">
-                        <span class="mv-label">Emotional</span>
-                        <h3 class="mv-title">နေမဝင်ခင် နေကွယ်သွားတဲ့နေ့</h3>
-                        <p class="mv-description">By စန်းမင်းပိုင် - A heartfelt ballad capturing moments before the darkness.</p>
+                        <span class="mv-label" data-i18n="mv.m4.label">Emotional</span>
+                        <h3 class="mv-title" data-i18n="mv.m4.title">နေမဝင်ခင် နေကွယ်သွားတဲ့နေ့</h3>
+                        <p class="mv-description" data-i18n="mv.m4.desc">By စန်းမင်းပိုင် - A heartfelt ballad capturing moments before the darkness.</p>
                         <a href="https://www.youtube.com/watch?v=GwTMFYgY27M&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6" target="_blank" rel="noopener noreferrer" class="mv-youtube-link">
                             <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                            <span>Watch on YouTube</span>
+                            <span data-i18n="common.watchYoutube">Watch on YouTube</span>
                         </a>
                     </div>
                 </div>
@@ -656,9 +1374,10 @@
                      data-poster="media/poster/ISdHekRNbyc.jpg"
                      data-preview="media/preview/ISdHekRNbyc.mp4"
                      data-youtube="https://www.youtube.com/watch?v=ISdHekRNbyc&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6"
-                     data-title="မိုးမခချစ်သူ - Naw Friday">
+                     data-title="မိုးမခချစ်သူ - Naw Friday"
+                     data-i18n-title="mv.m5.title">
                     <div class="mv-embed-wrapper">
-                        <img class="mv-poster" src="media/poster/ISdHekRNbyc.jpg" alt="မိုးမခချစ်သူ - Naw Friday" loading="lazy" width="1280" height="720">
+                        <img class="mv-poster" src="media/poster/ISdHekRNbyc.jpg" alt="မိုးမခချစ်သူ - Naw Friday" data-i18n-alt="mv.m5.title" loading="lazy" width="1280" height="720">
                         <video class="mv-preview" muted loop playsinline preload="none" data-preview-src="media/preview/ISdHekRNbyc.mp4" aria-hidden="true" tabindex="-1"></video>
                         <div class="mv-play-overlay">
                             <span class="mv-play-btn" aria-hidden="true">
@@ -667,12 +1386,12 @@
                         </div>
                     </div>
                     <div class="mv-embed-info">
-                        <span class="mv-label">Love</span>
-                        <h3 class="mv-title">မိုးမခချစ်သူ</h3>
-                        <p class="mv-description">By Naw Friday - A beautiful love song amidst the revolution.</p>
+                        <span class="mv-label" data-i18n="mv.m5.label">Love</span>
+                        <h3 class="mv-title" data-i18n="mv.m5.title">မိုးမခချစ်သူ</h3>
+                        <p class="mv-description" data-i18n="mv.m5.desc">By Naw Friday - A beautiful love song amidst the revolution.</p>
                         <a href="https://www.youtube.com/watch?v=ISdHekRNbyc&list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6" target="_blank" rel="noopener noreferrer" class="mv-youtube-link">
                             <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                            <span>Watch on YouTube</span>
+                            <span data-i18n="common.watchYoutube">Watch on YouTube</span>
                         </a>
                     </div>
                 </div>
@@ -680,11 +1399,11 @@
             
             <div class="mv-cta">
                 <div class="mv-count">
-                    <span class="count-number">18</span>
-                    <span class="count-label">Music Videos</span>
+                    <span class="count-number" lang="en">18</span>
+                    <span class="count-label" data-i18n="mv.countLabel">Music Videos</span>
                 </div>
                 <a href="https://www.youtube.com/playlist?list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large btn-shine">
-                    <span class="btn-text">Watch Full Playlist on YouTube</span>
+                    <span class="btn-text" data-i18n="mv.playlistCta">Watch Full Playlist on YouTube</span>
                     <span class="btn-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>
                 </a>
             </div>
@@ -697,124 +1416,124 @@
             <div class="section-header">
                 <div class="section-tag">
                     <span class="tag-line"></span>
-                    <span class="section-number">04</span>
-                    <span class="tag-label">BEHIND THE SCENES</span>
+                    <span class="section-number" lang="en">04</span>
+                    <span class="tag-label" data-i18n="gallery.tag">BEHIND THE SCENES</span>
                 </div>
-                <h2 class="section-title"><span class="title-accent">Behind</span> the Lens</h2>
-                <p class="section-subtitle">Moments from the field • Stories in frames</p>
+                <h2 class="section-title"><span class="title-accent" data-i18n="gallery.titleAccent">Behind</span> <span data-i18n="gallery.titleMain">the Lens</span></h2>
+                <p class="section-subtitle" data-i18n="gallery.subtitle">Moments from the field • Stories in frames</p>
             </div>
             
             <div class="gallery-grid">
-                <div class="gallery-item large" data-caption="At the historic temples of Bagan, Myanmar">
-                    <img src="images/profile-bagan.jpg" alt="Phyoe Dhana at the ancient temples of Bagan" loading="lazy" width="800" height="600">
+                <div class="gallery-item large" data-caption="At the historic temples of Bagan, Myanmar" data-i18n-caption="gallery.g1">
+                    <img src="images/profile-bagan.jpg" alt="Phyoe Dhana at the ancient temples of Bagan" data-i18n-alt="gallery.g1" loading="lazy" width="959" height="959">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">At the Temples — Bagan, Myanmar</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.g1">At the Temples — Bagan, Myanmar</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="On set with gimbal — Filming on location">
-                    <img src="images/filming-gimbal.jpg" alt="Phyoe Dhana filming with gimbal on location" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="On set with gimbal — Filming on location" data-i18n-caption="gallery.g2">
+                    <img src="images/filming-gimbal.jpg" alt="Phyoe Dhana filming with gimbal on location" data-i18n-alt="gallery.g2" loading="lazy" width="960" height="960">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">On Set — Filming with Gimbal</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.g2">On Set — Filming with Gimbal</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Community resistance — Three-finger salute of solidarity">
-                    <img src="images/community-resistance.jpg" alt="Community members showing the three-finger salute of resistance" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Community resistance — Three-finger salute of solidarity" data-i18n-caption="gallery.g3">
+                    <img src="images/community-resistance.jpg" alt="Community members showing the three-finger salute of resistance" data-i18n-alt="gallery.g3" loading="lazy" width="2048" height="1536">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Three-Finger Salute — Spring Revolution</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.g3">Three-Finger Salute — Spring Revolution</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item wide" data-caption="Behind the Civil War — A newly launched documentary by Phyoe Dhana">
-                    <img src="images/behind-civil-war.jpg" alt="Behind the Civil War documentary - civilians in Myanmar" loading="lazy" width="800" height="400">
+                <div class="gallery-item" data-caption="Behind the Civil War — A newly launched documentary by Phyoe Dhana" data-i18n-caption="gallery.g4">
+                    <img src="images/behind-civil-war.jpg" alt="Behind the Civil War documentary - civilians in Myanmar" data-i18n-alt="gallery.g4" loading="lazy" width="1054" height="1581" style="object-position: center 20%;">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Behind the Civil War — New Documentary</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.g4">Behind the Civil War — New Documentary</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="School children — The future generation of Myanmar">
-                    <img src="images/children-school.jpg" alt="School children studying in Myanmar" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="School children — The future generation of Myanmar" data-i18n-caption="gallery.g5">
+                    <img src="images/children-school.jpg" alt="School children studying in Myanmar" data-i18n-alt="gallery.g5" loading="lazy" width="479" height="480">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Education — Future Generation</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.g5">Education — Future Generation</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="The Shattered Dream — Child in a moment of candlelight reflection">
-                    <img src="images/shattered-dream-child.jpg" alt="The Shattered Dream - child lit by candlelight" loading="lazy" width="600" height="400">
+                <div class="gallery-item wide" data-caption="The Shattered Dream — Child in a moment of candlelight reflection" data-i18n-caption="gallery.g6">
+                    <img src="images/shattered-dream-child.jpg" alt="The Shattered Dream - child lit by candlelight" data-i18n-alt="gallery.g6" loading="lazy" width="1280" height="720">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">The Shattered Dream — Child</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.g6">The Shattered Dream — Child</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 01)">
-                    <img src="images/gallery-april-19-2026/2569-04-19%2011.08.31.jpg" alt="Field diary photo set 01 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 01)" data-i18n-caption="gallery.fieldDiary01">
+                    <img src="images/gallery-april-19-2026/2569-04-19%2011.08.31.jpg" alt="Field diary photo set 01 from April 19, 2026" data-i18n-alt="gallery.fieldDiary01" loading="lazy" width="1600" height="1200">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (01)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary01">Field Diary — April 19, 2026 (01)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 02)">
-                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.44.jpeg" alt="Field diary photo set 02 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 02)" data-i18n-caption="gallery.fieldDiary02">
+                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.44.jpeg" alt="Field diary photo set 02 from April 19, 2026" data-i18n-alt="gallery.fieldDiary02" loading="lazy" width="1600" height="1200">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (02)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary02">Field Diary — April 19, 2026 (02)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 03)">
-                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.45.jpeg" alt="Field diary photo set 03 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 03)" data-i18n-caption="gallery.fieldDiary03">
+                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.45.jpeg" alt="Field diary photo set 03 from April 19, 2026" data-i18n-alt="gallery.fieldDiary03" loading="lazy" width="1600" height="2134">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (03)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary03">Field Diary — April 19, 2026 (03)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 04)">
-                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.47.jpeg" alt="Field diary photo set 04 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 04)" data-i18n-caption="gallery.fieldDiary04">
+                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.47.jpeg" alt="Field diary photo set 04 from April 19, 2026" data-i18n-alt="gallery.fieldDiary04" loading="lazy" width="1600" height="2134">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (04)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary04">Field Diary — April 19, 2026 (04)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 05)">
-                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.48.jpeg" alt="Field diary photo set 05 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 05)" data-i18n-caption="gallery.fieldDiary05">
+                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.48.jpeg" alt="Field diary photo set 05 from April 19, 2026" data-i18n-alt="gallery.fieldDiary05" loading="lazy" width="1600" height="2134">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (05)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary05">Field Diary — April 19, 2026 (05)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 06)">
-                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.49.jpeg" alt="Field diary photo set 06 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 06)" data-i18n-caption="gallery.fieldDiary06">
+                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.49.jpeg" alt="Field diary photo set 06 from April 19, 2026" data-i18n-alt="gallery.fieldDiary06" loading="lazy" width="1600" height="2134">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (06)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary06">Field Diary — April 19, 2026 (06)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 07)">
-                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.50.jpeg" alt="Field diary photo set 07 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 07)" data-i18n-caption="gallery.fieldDiary07">
+                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.50.jpeg" alt="Field diary photo set 07 from April 19, 2026" data-i18n-alt="gallery.fieldDiary07" loading="lazy" width="1600" height="2134">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (07)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary07">Field Diary — April 19, 2026 (07)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 08)">
-                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.52.jpeg" alt="Field diary photo set 08 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 08)" data-i18n-caption="gallery.fieldDiary08">
+                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.08.52.jpeg" alt="Field diary photo set 08 from April 19, 2026" data-i18n-alt="gallery.fieldDiary08" loading="lazy" width="1600" height="1200">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (08)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary08">Field Diary — April 19, 2026 (08)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 09)">
-                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.09.01.jpeg" alt="Field diary photo set 09 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 09)" data-i18n-caption="gallery.fieldDiary09">
+                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.09.01.jpeg" alt="Field diary photo set 09 from April 19, 2026" data-i18n-alt="gallery.fieldDiary09" loading="lazy" width="1600" height="2134">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (09)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary09">Field Diary — April 19, 2026 (09)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
-                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 10)">
-                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.09.03.jpeg" alt="Field diary photo set 10 from April 19, 2026" loading="lazy" width="600" height="400">
+                <div class="gallery-item" data-caption="Field diary — April 19, 2026 (Set 10)" data-i18n-caption="gallery.fieldDiary10">
+                    <img src="images/gallery-april-19-2026/photo_2569-04-19%2011.09.03.jpeg" alt="Field diary photo set 10 from April 19, 2026" data-i18n-alt="gallery.fieldDiary10" loading="lazy" width="1600" height="1200">
                     <div class="gallery-overlay">
-                        <span class="gallery-caption">Field Diary — April 19, 2026 (10)</span>
-                        <span class="gallery-expand-icon">⤢</span>
+                        <span class="gallery-caption" data-i18n="gallery.fieldDiary10">Field Diary — April 19, 2026 (10)</span>
+                        <span class="gallery-expand-icon" aria-hidden="true">⤢</span>
                     </div>
                 </div>
             </div>
@@ -833,30 +1552,30 @@
             <div class="section-header light">
                 <div class="section-tag">
                     <span class="tag-line"></span>
-                    <span class="section-number">05</span>
-                    <span class="tag-label">LATEST PROJECT</span>
+                    <span class="section-number" lang="en">05</span>
+                    <span class="tag-label" data-i18n="ongoing.tag">LATEST PROJECT</span>
                 </div>
-                <h2 class="section-title"><span class="title-accent">New</span> Project Launched</h2>
+                <h2 class="section-title"><span class="title-accent" data-i18n="ongoing.titleAccent">New</span> <span data-i18n="ongoing.titleMain">Project Launched</span></h2>
             </div>
             <div class="ongoing-content">
-                <div class="ongoing-badge"><span class="pulse"></span><span class="badge-label">Launched</span></div>
-                <h3 class="ongoing-title">Behind the Civil War</h3>
+                <div class="ongoing-badge"><span class="pulse"></span><span class="badge-label" data-i18n="ongoing.badge">Launched</span></div>
+                <h3 class="ongoing-title" data-i18n="ongoing.projectTitle">Behind the Civil War</h3>
                 <div class="ongoing-meta">
-                    <div class="meta-item"><span class="meta-label">Type</span><span class="meta-value">Feature-Length Documentary</span></div>
-                    <div class="meta-item"><span class="meta-label">Location</span><span class="meta-value">Myanmar (Burma)</span></div>
+                    <div class="meta-item"><span class="meta-label" data-i18n="ongoing.metaTypeLabel">Type</span><span class="meta-value" data-i18n="ongoing.metaTypeValue">Feature-Length Documentary</span></div>
+                    <div class="meta-item"><span class="meta-label" data-i18n="ongoing.metaLocLabel">Location</span><span class="meta-value" data-i18n="ongoing.metaLocValue">Myanmar (Burma)</span></div>
                 </div>
                 <div class="ongoing-synopsis">
-                    <h4>About the Project</h4>
-                    <p>Phyoe Dhana has launched a new documentary project titled <em>Behind the Civil War</em>. For this project, he plans to travel to Myanmar for an extended period to document the lives of civilians living amid the ongoing civil war, with the aim of producing a feature-length documentary.</p>
-                    <p style="margin-top: var(--space-sm); opacity: 0.85;">Updates on the project's progress will be shared regularly. You can support his filmmaking directly by donating.</p>
+                    <h4 data-i18n="ongoing.aboutHeading">About the Project</h4>
+                    <p data-i18n-html="ongoing.synopsis1Html">Phyoe Dhana has launched a new documentary project titled <em>Behind the Civil War</em>. For this project, he plans to travel to Myanmar for an extended period to document the lives of civilians living amid the ongoing civil war, with the aim of producing a feature-length documentary.</p>
+                    <p style="margin-top: var(--space-sm); opacity: 0.85;" data-i18n="ongoing.synopsis2">Updates on the project's progress will be shared regularly. You can support his filmmaking directly by donating.</p>
                 </div>
                 <div class="ongoing-note">
                     <div class="note-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
-                    <p>This project has no grant or support from other organizations. Equipment support provided by <strong>Docu Athan</strong>.</p>
+                    <p data-i18n-html="ongoing.noteHtml">This project has no grant or support from other organizations. Equipment support provided by <strong>Docu Athan</strong>.</p>
                 </div>
                 <div class="ongoing-cta" style="margin-top: var(--space-lg); text-align: center;">
                     <a href="https://www.docuathan.com/en/behind-civil-war" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-shine">
-                        <span class="btn-text">Learn More on Docu Athan</span>
+                        <span class="btn-text" data-i18n="ongoing.cta">Learn More on Docu Athan</span>
                         <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
                     </a>
                 </div>
@@ -866,7 +1585,7 @@
                         <div class="viewfinder-corner tr"></div>
                         <div class="viewfinder-corner bl"></div>
                         <div class="viewfinder-corner br"></div>
-                        <div class="viewfinder-center"><div class="recording-dot"></div><span>REC</span></div>
+                        <div class="viewfinder-center"><div class="recording-dot"></div><span lang="en" data-i18n="hero.rec">REC</span></div>
                         <div class="viewfinder-grid"></div>
                     </div>
                 </div>
@@ -879,21 +1598,21 @@
         <div class="container">
             <div class="support-content">
                 <div class="support-text">
-                    <span class="support-label">Make a Difference</span>
-                    <h2 class="support-title">Support Independent Filmmaking</h2>
-                    <p class="support-description">Every story deserves to be told. Your support helps bring untold narratives of resilience, hope, and resistance to the world. Together, we can ensure these voices are heard.</p>
+                    <span class="support-label" data-i18n="support.label">Make a Difference</span>
+                    <h2 class="support-title" data-i18n="support.title">Support Independent Filmmaking</h2>
+                    <p class="support-description" data-i18n="support.desc">Every story deserves to be told. Your support helps bring untold narratives of resilience, hope, and resistance to the world. Together, we can ensure these voices are heard.</p>
                     <div class="support-info">
-                        <p>The full amount of your donation will be sent to Phyoe Dhana and used for:</p>
+                        <p data-i18n="support.infoLead">The full amount of your donation will be sent to Phyoe Dhana and used for:</p>
                         <ul>
-                            <li>Daily expenses while in exile</li>
-                            <li>Equipment and production costs</li>
-                            <li>Future documentary projects</li>
+                            <li data-i18n="support.infoLi1">Daily expenses while in exile</li>
+                            <li data-i18n="support.infoLi2">Equipment and production costs</li>
+                            <li data-i18n="support.infoLi3">Future documentary projects</li>
                         </ul>
                     </div>
                     <div class="support-features">
-                        <div class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><span>Fund Documentary Production</span></div>
-                        <div class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10,8 16,12 10,16" fill="currentColor"/></svg></div><span>Enable Story Distribution</span></div>
-                        <div class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><span>Support Filmmaker Safety</span></div>
+                        <div class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><span data-i18n="support.feat1">Fund Documentary Production</span></div>
+                        <div class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10,8 16,12 10,16" fill="currentColor"/></svg></div><span data-i18n="support.feat2">Enable Story Distribution</span></div>
+                        <div class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><span data-i18n="support.feat3">Support Filmmaker Safety</span></div>
                     </div>
                 </div>
                 <div class="support-cta">
@@ -901,14 +1620,14 @@
                         <div class="cta-visual">
                             <div class="heart-animation"><svg viewBox="0 0 100 100" class="heart-svg"><path class="heart-path" d="M50 88C50 88 10 60 10 35C10 20 22 10 35 10C42 10 48 14 50 20C52 14 58 10 65 10C78 10 90 20 90 35C90 60 50 88 50 88Z"/></svg></div>
                         </div>
-                        <h3>Support via Docu Athan</h3>
-                        <p>Your contribution directly supports documentary filmmaking and storytelling.</p>
+                        <h3 data-i18n="support.cardTitle">Support via Docu Athan</h3>
+                        <p data-i18n="support.cardDesc">Your contribution directly supports documentary filmmaking and storytelling.</p>
                         <div class="donation-options">
-                            <span class="donation-label">Suggested amounts:</span>
-                            <div class="donation-amounts"><span>¥1,000</span><span>¥3,000</span><span>¥5,000</span><span>¥10,000</span></div>
+                            <span class="donation-label" data-i18n="support.suggestedLabel">Suggested amounts:</span>
+                            <div class="donation-amounts" lang="en"><span>¥1,000</span><span>¥3,000</span><span>¥5,000</span><span>¥10,000</span></div>
                         </div>
                         <a href="https://www.docuathan.com/en/phyoe-dhana" target="_blank" rel="noopener noreferrer" class="btn btn-support btn-shine">
-                            <span class="btn-text">Donate Now</span>
+                            <span class="btn-text" data-i18n="support.donateBtn">Donate Now</span>
                             <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
                         </a>
                     </div>
@@ -923,19 +1642,19 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <span class="footer-logo">Phyoe Dhana</span>
-                    <p class="footer-tagline">Documentary Filmmaker • Music Video Director • Myanmar in Exile</p>
-                    <div class="footer-pr-logo"><span class="pr-initials-sm">PR</span><span class="pr-text-sm">Premium Record • Visual Production</span></div>
+                    <span class="footer-logo" lang="en">Phyoe Dhana</span>
+                    <p class="footer-tagline" data-i18n="footer.tagline">Documentary Filmmaker • Music Video Director • Myanmar in Exile</p>
+                    <div class="footer-pr-logo"><span class="pr-initials-sm" lang="en">PR</span><span class="pr-text-sm" data-i18n="footer.prText">Premium Record • Visual Production</span></div>
                 </div>
                 <div class="footer-social">
                     <a href="https://www.facebook.com/PhyoeDhana" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
                     <a href="https://www.instagram.com/phyoe_dhana/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
                     <a href="https://www.youtube.com/playlist?list=PLP95znBjgkWzL2ypitzHsqJ-Mkoy1qHL6" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
                 </div>
-                <div class="footer-quote"><p>"The camera is a tool of truth—it sees what we choose to show the world."</p></div>
+                <div class="footer-quote"><p data-i18n="footer.quote">"The camera is a tool of truth—it sees what we choose to show the world."</p></div>
                 <div class="footer-bottom">
-                    <p class="copyright">© 2024 Phyoe Dhana. All stories deserve to be told.</p>
-                    <p class="equipment-credit">Equipment support by <a href="https://www.docuathan.com" target="_blank" rel="noopener noreferrer">Docu Athan</a></p>
+                    <p class="copyright" data-i18n="footer.copyright">© 2024 Phyoe Dhana. All stories deserve to be told.</p>
+                    <p class="equipment-credit" data-i18n-html="footer.equipmentHtml">Equipment support by <a href="https://www.docuathan.com" target="_blank" rel="noopener noreferrer">Docu Athan</a></p>
                 </div>
             </div>
         </div>
@@ -943,30 +1662,30 @@
     </footer>
 
     <!-- Back to Top -->
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" data-i18n-aria="a11y.backToTop">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
     </button>
 
     <!-- Lightbox -->
     <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
-        <button class="lightbox-nav lightbox-prev" aria-label="Previous image">&#10094;</button>
-        <button class="lightbox-nav lightbox-next" aria-label="Next image">&#10095;</button>
-        <img src="" alt="" class="lightbox-image">
+        <button class="lightbox-close" aria-label="Close lightbox" data-i18n-aria="a11y.closeLightbox">&times;</button>
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous image" data-i18n-aria="a11y.prevImage">&#10094;</button>
+        <button class="lightbox-nav lightbox-next" aria-label="Next image" data-i18n-aria="a11y.nextImage">&#10095;</button>
+        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" class="lightbox-image">
         <p class="lightbox-caption"></p>
     </div>
 
     <!-- Video Lightbox -->
     <div class="video-lightbox" id="videoLightbox" hidden>
         <div class="vlb-backdrop" data-vlb-close></div>
-        <div class="vlb-dialog" role="dialog" aria-modal="true" aria-label="Video player" tabindex="-1">
-            <button class="vlb-close" data-vlb-close aria-label="Close">
+        <div class="vlb-dialog" role="dialog" aria-modal="true" aria-label="Video player" data-i18n-aria="a11y.videoPlayer" tabindex="-1">
+            <button class="vlb-close" data-vlb-close aria-label="Close" data-i18n-aria="a11y.closeLightbox">
                 <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M5 5l12 12M17 5L5 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
             </button>
-            <button class="vlb-nav vlb-nav--prev" data-vlb-prev aria-label="Previous video" hidden>
+            <button class="vlb-nav vlb-nav--prev" data-vlb-prev aria-label="Previous video" data-i18n-aria="a11y.prevVideo" hidden>
                 <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M14 4l-7 7 7 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
-            <button class="vlb-nav vlb-nav--next" data-vlb-next aria-label="Next video" hidden>
+            <button class="vlb-nav vlb-nav--next" data-vlb-next aria-label="Next video" data-i18n-aria="a11y.nextVideo" hidden>
                 <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M8 4l7 7-7 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
             <div class="vlb-stage" data-vlb-stage></div>
@@ -974,13 +1693,14 @@
                 <h3 class="vlb-title" data-vlb-title></h3>
                 <a class="vlb-yt-link" data-vlb-ytlink href="#" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                    <span>Watch on YouTube</span>
+                    <span data-i18n="common.watchYoutube">Watch on YouTube</span>
                 </a>
                 <p class="vlb-counter" data-vlb-counter hidden></p>
             </div>
         </div>
     </div>
 
+    <script src="js/locales.js" defer></script>
     <script src="js/main.js" defer></script>
     <script src="js/animations.js" defer></script>
     <script src="js/portrait3d.js" defer></script>
